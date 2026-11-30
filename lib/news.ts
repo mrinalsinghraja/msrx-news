@@ -62,6 +62,51 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "aws-quick-docs-sheets-slides-ai-office-apps",
+    headline: "AWS announces Quick Docs, Quick Sheets and Quick Slides, office apps it says are built for people and AI agents to work in together",
+    standfirst:
+      "Amazon Web Services said on 30 November 2026 that it is adding documents, spreadsheets and presentations to its AWS Quick work assistant, with Quick Docs in preview from December and Quick Sheets and Quick Slides in preview in January 2027.",
+    category: "AI",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    place: "Las Vegas, US — announced around AWS’s re:Invent conference; the apps run in the cloud as part of AWS Quick",
+    body: [
+      "Amazon Web Services (AWS) announced Quick Docs, Quick Sheets and Quick Slides, documents, spreadsheets and presentations inside its AWS Quick work assistant, in a post by Jigar Thakkar, vice president of agentic AI for business at AWS Quick, published on 30 November 2026.[1][5] AWS says agents in the apps can keep data up to date, leave or respond to comments and make tracked edits, and that Quick has its own cursor so employees can see where agents are working.[1][6] GeekWire reported that AWS announced the apps on the eve of its re:Invent conference in Las Vegas, while AI Magazine reported that the announcement came from the conference.[4][5]",
+      "AWS says Quick Docs will be available in preview from December and Quick Sheets and Quick Slides in preview in January 2027.[1] An AWS notice posted on 29 November says the Quick Docs preview runs on web and desktop in five AWS Regions, US East (N. Virginia), US West (Oregon), Europe (Ireland), Europe (London) and Asia Pacific (Sydney), and that administrators must register to request access.[2] AWS says Quick Sheets is built on an in-memory columnar engine and supports more than 500 spreadsheet functions as well as pivot tables, and GeekWire reports that Swami Sivasubramanian, AWS vice president of agentic AI, said its calculation engine is written in Rust and that AI agents wrote the engine’s core.[1][4] AWS says the technology behind Quick Docs is already used by more than 150,000 Amazon employees each month.[1][4][6]",
+      "GeekWire reports that Sivasubramanian said in a briefing with reporters the week before the announcement that the apps were built so that AI was not “bolted onto a legacy experience”, and that Quick customers kept exporting its work into Word or Excel and importing the changes back.[4] GeekWire reports that the apps are included in Quick’s existing pricing, that files can be imported from and exported to Word, Excel and PowerPoint, and that Quick launched last year at $20 per user per month for its Professional plan and $40 for Enterprise.[4] Notebookcheck reports that Quick offers a free plan and that paid team plans start at $20 per user per month.[6]",
+      "In the same announcement AWS described a catalog, in preview, of connectors, agents, skills and plugins for seven industries: automotive, financial services, legal, life sciences, oil and gas, power and utilities, and telco.[1][5] AWS says it and HP are working to make Quick available on select HP AI PCs in 2027 with hybrid AI, in which Quick plans each request on AWS and much of the work runs on the PC.[1][6] Gagan Singh, senior vice president at Personal Systems at HP, said: “Our customers are asking where AI should run, and we believe the answer is hybrid AI.”[1] AWS also announced, in preview, a proactive assistant that it says finds changes across email, meetings, chat, documents, dashboards and news and prepares the follow-up, sending nothing without the user’s approval.[1][3] AWS says Quick is also adding a voice mode and a handoff to Kiro, which it describes as an agentic engineering system.[1]",
+      "GeekWire reports that AWS shut down its WorkDocs file-sharing service in 2025 and its Chime meeting app this year and plans to end its WorkMail email service in 2027, and that its Amazon Connect contact-center service has grown into a billion-dollar business.[4] Jason Wong, a Gartner analyst who was briefed on the news, told GeekWire that large companies will not replace Microsoft 365 or Google Workspace with Quick or similar tools anytime soon, though small businesses might consider it, and he called the idea that business software needs to be rebuilt for AI “an oversimplification”.[4] GeekWire also reports that Amazon is itself a major Microsoft 365 customer, and that when asked whether Amazon plans to move its own employees off it, Sivasubramanian said Amazon employees have always been able to choose their tools.[4]",
+    ],
+    keyDates: [
+      { date: "October 2025", what: "Quick launches as Amazon Quick Suite, according to GeekWire; it was renamed AWS Quick in November 2026" },
+      { date: "29 November 2026", what: "AWS posts a notice that Quick Docs is coming to preview (time not reported)" },
+      { date: "30 November 2026", what: "AWS publishes Jigar Thakkar’s announcement of Quick Docs, Quick Sheets and Quick Slides; GeekWire publishes its report (times with time zone not reported)" },
+      { date: "December 2026", what: "Quick Docs preview access begins for accepted customers, according to AWS" },
+      { date: "January 2027", what: "Quick Sheets and Quick Slides are due in preview, according to AWS" },
+      { date: "2027", what: "AWS and HP plan to bring Quick with hybrid AI to select HP AI PCs" },
+    ],
+    confirmed: [
+      "AWS announced Quick Docs, Quick Sheets and Quick Slides on 30 November 2026, with Quick Docs in preview from December and Quick Sheets and Quick Slides in January 2027.",
+      "AWS says agents can comment and make tracked edits in the files, that Quick has its own cursor, and that Quick Sheets supports more than 500 spreadsheet functions and pivot tables.",
+      "AWS says it and HP are working to bring Quick with hybrid AI to select HP AI PCs in 2027.",
+    ],
+    unclear: [
+      "Pricing: GeekWire reports the apps are included in Quick’s existing pricing and that Quick costs $20 or $40 per user per month, Notebookcheck reports a free plan and paid team plans from $20, and the AWS posts we read do not state a price.",
+      "When the apps will be generally available, and in which AWS Regions Quick Sheets and Quick Slides will run: the sources give preview dates only.",
+      "Where the announcement was made: GeekWire says on the eve of re:Invent in Las Vegas, and AI Magazine says it came from the conference.",
+      "Whether Amazon will move its own employees from Microsoft 365 to the new apps: Sivasubramanian said only that employees have always been able to choose their tools.",
+    ],
+    sources: [
+      { name: "Amazon — AWS Quick’s new AI-native productivity tools transform how work gets done, by Jigar Thakkar (30 November 2026)", url: "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work", kind: "Official" },
+      { name: "AWS What’s New — AWS Quick now includes Quick Docs (Preview) (29 November 2026)", url: "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/", kind: "Official" },
+      { name: "AWS What’s New — AWS Quick now catches what changes in your work and follows up the way you would (Preview) (30 November 2026)", url: "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/", kind: "Official" },
+      { name: "GeekWire — Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets (30 November 2026)", url: "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/", kind: "Reporting" },
+      { name: "AI Magazine — AWS Quick Brings AI Agents Into Docs, Sheets and Slides (30 November 2026)", url: "https://aimagazine.com/news/aws-quick-brings-ai-agents-into-docs-sheets-slides", kind: "Reporting" },
+      { name: "Notebookcheck — Amazon takes on Microsoft Office and Google Docs with its own Docs, Sheets and Slides (30 November 2026)", url: "https://www.notebookcheck.net/Amazon-takes-on-Microsoft-Office-and-Google-Docs-with-its-own-Docs-Sheets-and-Slides.1463235.0.html", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-11-30", note: "First published." }],
+  },
+  {
     slug: "ai-training-opt-out-policy-token-robots-txt",
     headline: "Anthropic, Google, Microsoft and OpenAI say they will honour a shared robots.txt signal for AI training opt-outs; the IETF draft behind it has no formal standing",
     standfirst:
