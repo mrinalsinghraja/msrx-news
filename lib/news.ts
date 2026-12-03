@@ -62,6 +62,50 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "sam-altman-makes-aws-cameo-as-amazon-and-openai-expand",
+    headline: "OpenAI and Amazon Web Services announce expanded cybersecurity and cloud partnership at re:Invent",
+    standfirst:
+      "OpenAI chief executive Sam Altman joined Amazon Web Services chief executive Matt Garman on stage at AWS re:Invent in Las Vegas on 1 December 2026 as the companies announced an expanded partnership covering cybersecurity models, joint engineering teams and data-center deployments.",
+    category: "Business",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    place: "Las Vegas, Nevada, US — AWS re:Invent 2026",
+    body: [
+      "OpenAI and Amazon Web Services (AWS) said on 1 December 2026 that they are expanding their partnership to help enterprises strengthen cyber defenses and deploy AI, with OpenAI's Cyber models on Amazon Bedrock, AWS credits for eligible customers, and joint engineering support.[1][2] OpenAI said its models have grown faster on Bedrock than any other provider in less than six months, though AWS and OpenAI did not give numbers, GeekWire reported.[1][4] Altman appeared alongside Garman during the Tuesday keynote in Las Vegas, where Garman said he loved the “deep partnership that we’ve built with OpenAI.”[4] Altman said demand for OpenAI's models on Bedrock had exceeded expectations, saying “I don’t think we knew it was going to be this much.”[4]",
+      "Eligible AWS customers can access GPT-6 Cyber through a program called Daybreak Red, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue, to find vulnerabilities and test defenses, according to OpenAI and AWS.[1][2] GPT-6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks, the companies said.[1][2] OpenAI is offering up to $25 million in OpenAI-funded AWS credits to eligible customers in essential-services industries, worth $50,000 per customer, expiring on 31 March 2027.[1][2][4] AWS said it will also connect its AWS Continuum vulnerability-prioritization tool with Daybreak so security teams can validate which flaws are exploitable before fixing them.[1][2] JPMorgan Chase is using OpenAI's Cyber models on Bedrock for red-teaming and penetration testing, OpenAI and Altman said.[1][4] Robinhood's chief information security officer Evan McHenry and Notion's head of platform security Jacob Brackett both said pairing AWS Continuum findings with Daybreak helped them prioritize and fix vulnerabilities faster.[1] AWS vice president of security John Sheehan said AWS and OpenAI “share a belief that defenders should have the advantage.”[3]",
+      "The companies also announced a joint forward-deployed engineering program in which AWS, OpenAI and OpenAI Deployment Company staff will work inside customers' own AWS environments, which AWS described as the first time a cloud provider and an AI lab have jointly staffed such teams.[1][2][4] AWS is also bringing OpenAI models to customers' own data centers through Amazon Bedrock via AWS AI Factories, for governments and enterprises with strict security or data-sovereignty requirements.[1][2] Altman said security is “the single top issue on customers’ minds right now” and called the new cyber models' ability to find and help fix vulnerabilities “a ray of sunshine.”[4] OpenAI released GPT-6 Cyber on 5 November 2026, rating its cyber capabilities “critical,” and initially limited it to vetted customers before Tuesday's expansion to eligible AWS customers, GeekWire reported.[4] Daybreak Red and Daybreak Blue, giving access to the earlier GPT-5.6 Cyber and GPT-5.6 Sol models, had already been available to eligible customers on Bedrock in the US East (Ohio) region since 11 August 2026, according to AWS.[3]",
+      "GeekWire noted that Amazon has invested up to $50 billion in OpenAI and expanded its AWS commitment by $100 billion over eight years, on top of a $38 billion deal from November 2025, which includes 2 gigawatts of capacity on Amazon's Trainium chips.[4] Crypto Briefing reported that Amazon's $50 billion investment, announced 27 February 2026, includes $15 billion upfront and $35 billion tied to OpenAI meeting future milestones, and made Amazon the exclusive third-party cloud distributor of OpenAI Frontier models.[5] GeekWire reported that Amazon remains an Anthropic partner too, having agreed in April 2026 to invest up to $25 billion more in the Claude maker, while Microsoft has invested in Anthropic and offers Claude alongside OpenAI's models.[4] GeekWire recalled that three years earlier, then-AWS chief executive Adam Selipsky brought Anthropic's Dario Amodei on stage and said customers didn't want a cloud provider “beholden primarily to one model provider,” alluding to Altman's brief ouster and reinstatement at OpenAI.[4] GeekWire also reported that Amazon unveiled Ergo, a free open-weights model, at the same event, conceding that its own Nova models built to compete with OpenAI and Anthropic are “no longer at the frontier.”[4]",
+    ],
+    keyDates: [
+      { date: "November 2025", what: "AWS and OpenAI sign a $38 billion compute agreement, according to GeekWire and Crypto Briefing." },
+      { date: "27 February 2026", what: "Amazon announces a $50 billion investment in OpenAI, including $15 billion upfront, per Crypto Briefing." },
+      { date: "11 August 2026", what: "Daybreak Red and Daybreak Blue, giving access to GPT-5.6 Cyber and GPT-5.6 Sol, become available to eligible customers on Amazon Bedrock in US East (Ohio), per AWS." },
+      { date: "5 November 2026", what: "OpenAI releases GPT-6 Cyber, rated with “critical” cyber capabilities, according to GeekWire." },
+      { date: "1 December 2026", what: "OpenAI and AWS announce an expanded partnership at re:Invent in Las Vegas; Sam Altman appears with Matt Garman at the keynote." },
+      { date: "31 March 2027", what: "OpenAI-funded AWS credits for eligible Daybreak customers are set to expire, per OpenAI and AWS." },
+    ],
+    confirmed: [
+      "OpenAI and AWS announced an expanded partnership on 1 December 2026 at AWS re:Invent in Las Vegas, covering cybersecurity models, joint engineering and data-center deployments.",
+      "Eligible AWS customers can access GPT-6 Cyber via Daybreak Red and GPT-6 Sol/Luna via Daybreak Blue on Amazon Bedrock, with GPT-6.2 Cyber coming soon.",
+      "OpenAI is offering up to $25 million in AWS credits, worth $50,000 per eligible customer in essential-services industries, expiring 31 March 2027.",
+      "JPMorgan Chase is using OpenAI's cyber models on Amazon Bedrock for red-teaming and penetration testing.",
+    ],
+    unclear: [
+      "The exact figures behind OpenAI's claim that its Bedrock growth outpaced other providers were not given by AWS or OpenAI, per GeekWire.",
+      "Sources give differing totals and structures for Amazon's investment in OpenAI and related infrastructure spending, with GeekWire citing up to $50 billion plus $100 billion over eight years and Crypto Briefing detailing a $15 billion upfront/$35 billion contingent split.",
+      "No specific release date was given for GPT-6.2 Cyber on Bedrock beyond “coming soon.”",
+      "Whether Amazon's Ergo open-weights model announcement is directly tied to the OpenAI partnership, beyond being unveiled at the same event, was not stated.",
+    ],
+    sources: [
+      { name: "OpenAI — OpenAI and AWS expand partnership at re:Invent (1 December 2026)", url: "https://openai.com/index/openai-aws-reinvent-2026", kind: "Official" },
+      { name: "Amazon — AWS and OpenAI partner to help enterprises secure, build, and scale AI (1 December 2026)", url: "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai", kind: "Official" },
+      { name: "AWS — Accelerate cyber defense with OpenAI and AWS: Daybreak Red & Daybreak Blue now available to eligible customers on Amazon Bedrock (11 August 2026)", url: "https://aws.amazon.com/blogs/machine-learning/accelerate-cyber-defense-with-openai-and-aws-daybreak-red-daybreak-blue-now-available-to-eligible-customers-on-amazon-bedrock/", kind: "Official" },
+      { name: "GeekWire — Sam Altman makes AWS cameo as Amazon and OpenAI expand cybersecurity partnership (1 December 2026)", url: "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/", kind: "Reporting" },
+      { name: "Crypto Briefing — OpenAI and AWS expand partnership at re:Invent as Amazon's $50 billion bet takes shape (1 December 2026)", url: "https://cryptobriefing.com/openai-aws-expand-partnership-reinvent/", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-03", note: "First published." }],
+  },
+  {
     slug: "anthropic-pauses-frontier-model-releases-and-shifts",
     headline: "Anthropic delays next frontier model's pretraining by at least six weeks, CEO Dario Amodei calls for AI legislation",
     standfirst:
