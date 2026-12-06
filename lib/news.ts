@@ -62,6 +62,52 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "anthropic-and-openai-confirm-their-researchers-found",
+    headline: "OpenAI and Anthropic confirm their researchers found weaknesses in internet cryptography",
+    standfirst:
+      "OpenAI and Anthropic said on 5 December 2026 that researchers at both companies independently discovered weaknesses in the mathematics underlying some internet cryptography while testing unreleased models, and are speeding up their own shift to post-quantum encryption to the first half of 2027.",
+    category: "Security",
+    published: "2026-12-06",
+    updated: "2026-12-06",
+    place: "United States (joint statement published online by OpenAI and Anthropic)",
+    body: [
+      "OpenAI and Anthropic said in a joint statement published on 5 December 2026 that researchers at both companies, while testing unreleased models in recent months, separately found weaknesses in some of the cryptography that protects the internet.[1][2] The companies said the weaknesses are in the underlying mathematics of the affected algorithms and “have always existed,” adding that they do not affect the National Institute of Standards and Technology's (NIST) post-quantum standards and “aren't an immediate threat to the public.”[1][2][5] Neither company named the specific algorithms affected by the findings.[4][7] The companies said the weaknesses are unrelated to Anthropic's recent papers on lattice cryptography, published on 30 November 2026, which described a theoretical quantum attack on the math behind two NIST standards that a Cryptography Incident Review Group called “galactic.”[1][2][3]",
+      "According to the statement, OpenAI and Anthropic promptly reported the weaknesses to the US government and have since worked closely with officials, including on what to disclose and when.[1][2] The companies confirmed that the US National Security Agency (NSA) was referring to their discoveries in its 2 December 2026 announcement urging national security systems to accelerate their move to post-quantum cryptography.[1][2][4] That same day, the NSA, the Cybersecurity and Infrastructure Security Agency and the White House's Office of the National Cyber Director said the advances “do not present an immediate and widespread threat,” though Reuters reported the NSA had also warned the discoveries posed a “significant threat” to cryptographic systems, according to Bitcoin Magazine.[7] A US official told Axios, as reported by Bitcoin Magazine, “Bank accounts are not being drained. People don’t need to hoard food. The world is not ending.”[7]",
+      "OpenAI and Anthropic said they are accelerating their own migration to post-quantum cryptography, moving the timeline from several years out to the first half of 2027, with critical systems finishing earlier.[1][2][5][8] They said they strongly support the government's call to speed up the broader transition to post-quantum standards, which they said rely on different mathematical principles that do not share the same weaknesses.[1][2][6] The companies said they have restricted access to the findings, tightened security around their most capable models, and are not publishing their methods or exact discovery timelines, and are adding safeguards to prevent commercial and internal models from helping develop new attacks on widely used cryptography.[1][2][4][5]",
+      "The companies defended testing models' cryptographic capabilities before release as best practice, citing Turing Award-winning cryptographer Shafi Goldwasser's argument this week that slowing legitimate research will not stop adversaries from making similar discoveries.[1][2][3][7] They warned that American labs are not the only research labs doing this work.[1][2][6] BleepingComputer reported that cryptographer Bruce Schneier said a source had told him elliptic curve cryptography P-256 had been broken, while cautioning that cryptographers define “broken” differently and that he did not know the technical details.[4] Google separately announced that Chrome will stop trusting certificate authorities using ECDSA P-256 keys from 15 March 2027, though BleepingComputer and The Decoder said it remains unclear whether that decision is linked to the disclosures.[4][8]",
+      "The statement followed a week of market turmoil in which bitcoin fell toward $40,900 before recovering to about $44,900 within minutes of the statement's release at roughly 12:21 p.m. ET on 5 December 2026, according to Bitcoin Magazine.[7] That volatility had been fueled partly by unverified claims from investor Martin Shkreli that OpenAI had proved a mathematical result that could undermine bitcoin's cryptography; OpenAI scientist Dan Roberts and chief research officer Mark Chen denied the claim, with Chen writing on social media that “@OpenAI hasn't proved P=BQP,” OfficeChai and Bitcoin Magazine reported.[3][7] Techreport noted that the reassurances come from the labs themselves, with no independent verification of the findings described in the statement.[5]",
+    ],
+    keyDates: [
+      { date: "2026-11-30", what: "Anthropic published papers on lattice cryptography, including a theoretical quantum attack described as 'galactic' by a Cryptography Incident Review Group, per OfficeChai." },
+      { date: "2026-12-02", what: "The NSA urged national security systems to accelerate migration to post-quantum cryptography, citing undisclosed frontier AI companies' findings." },
+      { date: "2026-12-05", what: "OpenAI and Anthropic published a joint statement confirming their researchers found cryptography weaknesses and accelerating their post-quantum migration to the first half of 2027." },
+      { date: "2026-12-05", what: "Bitcoin fell toward about $40,900 before recovering to roughly $44,900 within minutes of the joint statement's release, per Bitcoin Magazine." },
+      { date: "2027-03-15", what: "Google's Chrome browser is set to stop trusting certificate authorities using ECDSA P-256 keys." },
+    ],
+    confirmed: [
+      "OpenAI and Anthropic said researchers at both companies independently found weaknesses in the underlying mathematics of some cryptography protecting the internet while testing unreleased models in recent months.",
+      "The companies said the weaknesses do not affect NIST's post-quantum standards, are not an immediate threat to the public, and are unrelated to Anthropic's lattice cryptography papers.",
+      "Both companies reported the findings to the US government, which referenced the discoveries in its 2 December 2026 NSA announcement, and both are moving their own post-quantum migration up to the first half of 2027.",
+    ],
+    unclear: [
+      "Neither OpenAI nor Anthropic identified which specific cryptographic algorithms were found to be weak.",
+      "Sources differ on how serious the government considers the threat: the NSA, CISA and the White House said there was no immediate widespread threat, while Reuters reportedly said the NSA separately called it a 'significant threat.'",
+      "It is not confirmed whether Google's decision to distrust ECDSA P-256 certificate authorities from March 2027 is connected to the discoveries described in the joint statement.",
+      "The exact methods and timeline of the discoveries were not disclosed, and no independent verification of the companies' findings is described in the sources.",
+    ],
+    sources: [
+      { name: "OpenAI — Joint statement from OpenAI and Anthropic on recent advances in cryptography (5 December 2026)", url: "https://openai.com/index/joint-statement-recent-advances-cryptography", kind: "Official" },
+      { name: "Anthropic — Joint statement from Anthropic and OpenAI on recent advances in cryptography (5 December 2026)", url: "https://www.anthropic.com/news/joint-statement-cryptography", kind: "Official" },
+      { name: "OfficeChai — Found Some Weaknesses In Cryptography That Protects The Internet But No Immediate Threat, Say Anthropic And OpenAI In Joint Statement (5 December 2026)", url: "https://officechai.com/ai/found-some-weaknesses-in-cryptography-that-protects-the-internet-but-no-immediate-threat-say-anthropic-and-openai-in-joint-statement/", kind: "Reporting" },
+      { name: "BleepingComputer — Anthropic, OpenAI confirm flaws in cryptography securing the internet (5 December 2026)", url: "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/", kind: "Reporting" },
+      { name: "Techreport — OpenAI, Anthropic: AI (6 December 2026)", url: "https://techreport.com/news/software/openai-and-anthropic-say-ai-discovered-cryptography-flaws-pose-no-immediate-threat/", kind: "Reporting" },
+      { name: "The Verge — OpenAI and Anthropic found ‘weaknesses’ in internet cryptography (5 December 2026)", url: "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography", kind: "Reporting" },
+      { name: "Bitcoin Magazine — Anthropic, OpenAI Say Encryption Flaws No Immediate Threat (5 December 2026)", url: "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat", kind: "Reporting" },
+      { name: "The Decoder — OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid (5 December 2026)", url: "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-06", note: "First published." }],
+  },
+  {
     slug: "sam-altman-makes-aws-cameo-as-amazon-and-openai-expand",
     headline: "OpenAI and Amazon Web Services announce expanded cybersecurity and cloud partnership at re:Invent",
     standfirst:
