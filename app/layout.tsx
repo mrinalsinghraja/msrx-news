@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     apple: { url: "/icons/apple-touch-icon.png", sizes: "180x180" },
   },
   openGraph: { title: SITE_NAME, description: DESCRIPTION, url: SITE_URL, siteName: SITE_NAME, locale: "en_US", type: "website" },
-  twitter: { card: "summary_large_image", creator: "@mrinalsinghraja", site: "@mrinalsinghraja" },
+  twitter: { card: "summary_large_image", creator: "@mrinalsinghraja", site: "@mrinalsinghraja", title: SITE_NAME, description: DESCRIPTION },
   robots: {
     index: true,
     follow: true,
