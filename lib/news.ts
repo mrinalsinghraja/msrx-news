@@ -62,6 +62,50 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "claude-s-new-explore-page-will-let-you-find-artifacts",
+    headline: "Anthropic launches Claude Explore beta to let colleagues find and reuse shared artifacts",
+    standfirst:
+      "Anthropic said on 9 December 2026 that it is launching Claude Explore in beta, a page letting Team and Enterprise customers find and reuse artifacts built by coworkers, alongside a public gallery of curated examples unavailable in the EU and UK.",
+    category: "AI",
+    published: "2026-12-11",
+    updated: "2026-12-11",
+    place: "Global (Claude Explore launched online; unavailable in the EU and UK for its public page)",
+    body: [
+      "Anthropic launched Claude Explore in beta on 9 December 2026, a new page where Team and Enterprise customers can find and reuse artifacts, which are documents, dashboards, small apps and other tools that coworkers have created by describing them to Claude.[1][2][3][4][5][6][7] Anthropic announced the feature in an X post, saying Explore lets users \"find artifacts people share and making your own version,\" with companies on Team and Enterprise plans getting their own Explore page and anyone able to browse a public one.[5][7] Each organization's page shows only artifacts an employee could already access, and selecting \"Make your own\" gives the user a private copy while the original stays with its creator.[1][2][3][6][7]",
+      "To list an artifact, a creator must share it and turn on a \"Show on Explore\" toggle, after which administrators can feature or pin artifacts at the top of the page, including work the creator did not personally add, unless the creator has disabled that setting.[1][3][4][6][7] ZDNet noted that while Anthropic said artifacts need the \"Show on Explore\" option enabled, a promotional video for the feature instead showed a cursor clicking a \"Share\" button.[6] Explore is on by default for Team plans, but Enterprise account owners must switch it on manually, and the feature is not available on Claude's mobile app or to HIPAA-ready organizations.[1][2][3][5][6][7]",
+      "Anthropic also opened a separate public Explore page, accessible without a Claude account, featuring curated work from Anthropic employees and invited creators, including a team-wide signing card by Felix Rieseberg and a \"Kudos Garden\" by Kevin Ngo that plants a flower when a colleague receives a Slack shout-out.[1][2][3][4][5][7] Ngo said of the idea, \"Many teams today have a 'kudos' system, but they don't feel rewarding.\"[5] The public page is not available in the EU or the UK, and a Claude account is required to make a personal copy from it, though no coding knowledge is needed.[1][3][4][6][7]",
+      "Anthropic cited Klaviyo as an example customer, saying the company's teams created more than 7,000 artifacts in 2026, including Black Friday and Cyber Monday dashboards, calculators and customer-escalation playbooks.[1][3][5] Klaviyo's lead AI architect for AI apps and platform, Kyle Jiang, said \"Explore has meaningfully helped us search and manage artifacts across the enterprise\" and that employees can \"build their own versions instead of starting from scratch.\"[1][5] Anthropic cautioned that it has not verified everything artifacts can do, stating \"We haven't verified everything these artifacts do,\" and advised users to check what an artifact can access before connecting accounts.[1][3][5][6][7] TechCrunch noted the concept resembles OpenAI's custom GPTs, which the report said \"failed to take off\" despite more than 3 million being created by the time OpenAI opened a marketplace in January 2024, and which OpenAI is now retiring in favor of \"plugins\".[2]",
+    ],
+    keyDates: [
+      { date: "2024", what: "Anthropic introduced artifacts, letting users create documents, dashboards and apps by describing them to Claude, according to TechCrunch and Digital Trends." },
+      { date: "September 2026", what: "Anthropic rolled its Cowork feature into the main Claude offering, according to Digital Trends." },
+      { date: "9 December 2026", what: "Anthropic launched Claude Explore in beta via an X post, giving Team and Enterprise organizations a page to find and reuse colleagues' artifacts and opening a public gallery." },
+      { date: "9 December 2026, 14:35 EST", what: "Crypto Briefing reported the Claude Explore launch, citing TechCrunch's same-day report." },
+      { date: "10 December 2026", what: "iThinkDifferent and Android Authority published further reporting on Claude Explore's features and rollout." },
+    ],
+    confirmed: [
+      "Anthropic launched Claude Explore in beta on 9 December 2026 for Team and Enterprise customers to find, run and copy artifacts created by coworkers using Claude.",
+      "Explore includes a separate public page, not available in the EU or UK, featuring curated artifacts from Anthropic staff and invited creators such as Felix Rieseberg and Kevin Ngo.",
+      "Making a personal copy of an artifact does not alter the original, which remains with its creator; copies from the public page exclude saved data.",
+      "Explore is on by default for Team plans but must be manually enabled by Enterprise account owners, and is unavailable on mobile and to HIPAA-ready organizations.",
+    ],
+    unclear: [
+      "Sources differ on exactly how an artifact gets listed on Explore: most describe a \"Show on Explore\" toggle, but ZDNet noted a promotional video instead showed a \"Share\" button being clicked.",
+      "It is not stated how many organizations or users have adopted Claude Explore beyond the Klaviyo example, or how widely the public page's curated-artifact selection extends.",
+      "The sources do not specify when, or whether, Explore will expand to the EU, UK or mobile app, beyond noting its current unavailability there.",
+    ],
+    sources: [
+      { name: "Unite.AI — Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts (9 December 2026)", url: "https://www.unite.ai/anthropic-launches-claude-explore-beta-for-reusing-shared-artifacts/", kind: "Reporting" },
+      { name: "TechCrunch — Claude's new explore page will let you find artifacts created by your colleagues (9 December 2026)", url: "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", kind: "Reporting" },
+      { name: "iThinkDifferent — Claude Explore Lets Teams Find and Copy Shared Artifacts (10 December 2026)", url: "https://www.ithinkdiff.com/claude-explore-shared-artifacts-teams/", kind: "Reporting" },
+      { name: "Crypto Briefing — Anthropic unveils Claude Explore page for finding colleagues' artifacts (9 December 2026)", url: "https://cryptobriefing.com/anthropic-claude-explore-page-artifacts/", kind: "Reporting" },
+      { name: "Digital Trends — Anthropic’s new Explore page turns Claude into a showroom for homemade AI apps (9 December 2026)", url: "https://www.digitaltrends.com/computing/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/", kind: "Reporting" },
+      { name: "ZDNet — How Claude's new artifacts hub lets you explore coworkers' tools (9 December 2026)", url: "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/", kind: "Reporting" },
+      { name: "Android Authority — Claude’s new Explore page lets you find artifacts others have built (10 December 2026)", url: "https://www.androidauthority.com/claude-explore-page-artifacts-3744948/", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-11", note: "First published." }],
+  },
+  {
     slug: "anthropic-bans-use-of-claude-to-research",
     headline: "Anthropic bans use of Claude AI models to research ways to break widely used cryptography",
     standfirst:
