@@ -104,7 +104,7 @@ export const stories: NewsStory[] = [
       { name: "Crypto Briefing — Anthropic bans use of Claude to develop attacks on widely used cryptography (8 December 2026)", url: "https://cryptobriefing.com/anthropic-claude-usage-policy-cryptography-ban/", kind: "Reporting" },
       { name: "Gulf Times — Anthropic Bans Using Claude Chatbot to Crack Encryption Systems (9 December 2026)", url: "https://www.gulf-times.com/article/739864/international/anthropic-bans-using-claude-chatbot-to-crack-encryption-systems", kind: "Reporting" },
       { name: "Interesting Engineering — Anthropic blocks Claude from developing new encryption attacks (8 December 2026)", url: "https://interestingengineering.com/ai-robotics/anthropic-claude-cryptography-restrictions", kind: "Reporting" },
-      { name: "Hacker News — Anthropic tries to block Claude AI from being used to crack security systems (9 December 2026)", url: "https://www.bbc.com/news/articles/cmg46px4gee7o", kind: "Reporting" },
+      { name: "BBC News — Anthropic tries to block Claude AI from being used to crack security systems (9 December 2026)", url: "https://www.bbc.com/news/articles/cmg46px4gee7o", kind: "Reporting" },
     ],
     updates: [{ date: "2026-12-10", note: "First published." }],
   },
