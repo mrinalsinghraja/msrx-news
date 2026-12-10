@@ -81,7 +81,7 @@ export const stories: NewsStory[] = [
     keyDates: [
       { date: "30 November 2026", what: "Anthropic published research papers on lattice cryptography describing a theoretical algorithm affecting post-quantum standards, according to Engadget." },
       { date: "2 December 2026", what: "The US National Security Agency issued a warning urging companies to adopt post-quantum cryptographic algorithms, per TechCrunch." },
-      { date: "3 December 2026", what: "Tech companies including Google, Microsoft, Amazon, Apple, OpenAI and Anthropic issued a joint statement backing the government's post-quantum cryptography push, per Engadget and TechCrunch; Security Boulevard also names Oracle among the companies." },
+      { date: "3 December 2026", what: "Tech companies signed a joint statement backing the government's post-quantum cryptography push, per Engadget and TechCrunch; The Verge names Google, Microsoft, Amazon, Apple, OpenAI and Anthropic among the signatories, and Security Boulevard also names Oracle." },
       { date: "5 December 2026", what: "Anthropic and OpenAI issued a joint statement saying cryptography research with their models had raised concerns at federal agencies." },
       { date: "8 December 2026", what: "Anthropic announced new usage-policy safeguards banning Claude use for cryptography-breaking research, effective on Opus 5.5, Fable 5.2 and Mythos 5.2." },
     ],
