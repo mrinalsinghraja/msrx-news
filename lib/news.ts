@@ -62,6 +62,53 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "openai-launches-skydive-a-chatgpt-computer-use-tool",
+    headline: "OpenAI launches Skydive, a faster real-time computer-use tool for ChatGPT on Mac",
+    standfirst:
+      "OpenAI said it has launched Skydive, a new ChatGPT desktop interface for macOS that lets users control their computer by voice or text at speeds the company says are more than ten times faster than its existing computer-use feature.",
+    category: "AI",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    place: "ChatGPT desktop app for macOS (OpenAI); announcement made in San Francisco-area press briefings and a livestream, as reported",
+    body: [
+      "OpenAI said it launched Skydive on 14 December 2026, a new interface in the ChatGPT desktop app for macOS that lets users operate a computer by speaking or typing instructions.[1][2][3] The company said Skydive runs more than ten times faster than ChatGPT's existing computer-use feature, with OpenAI reporting response times 17 times faster on a Default tier and 26 times faster on a paid Fastest tier compared with the same GPT-6.1 Terra model using the older tool.[1][2][3][8] Skydive is rolling out to ChatGPT Pro subscribers outside the European Economic Area, United Kingdom and Switzerland, and to all Business Premium subscribers worldwide, with OpenAI saying Windows support and access for Pro users in the excluded regions are coming soon.[1][2][3][4][7] Mashable additionally reported that OpenAI said on its livestream that Plus and Business Standard users would be able to try Skydive \"over the holidays.\"[2]",
+      "According to OpenAI, Skydive is powered by GPT-6.1 Terra and, instead of the screenshot-based loop used by its previous computer-use tool, streams a continuous live video feed of the desktop and a live audio stream of the user's voice to the model.[1][2][5][8] Ari Weinstein, who leads OpenAI's frontier interfaces team and joined via the company's 2025 acquisition of Software Applications Inc., said at a press briefing, “We built Skydive to keep you in control,” according to VentureBeat as cited by SiliconANGLE.[3] OpenAI engineer Ryan Hileman said “the model, the network, and the client all have to perform at incredible speeds,” according to TechCrunch, while Weinstein called the system “bit compute-intensive to run,” according to the same report.[6] On the OSWorld 2.1 benchmark, OpenAI reported Skydive completed tasks in about two minutes on average versus 11 minutes with the older tool, with accuracy OpenAI described as similar between the two, and cited a reported median human time of 1.6 hours per task.[1][2][3][7][8]",
+      "OpenAI said it redesigned its safety systems for Skydive's speed, using a fast first layer to screen actions in real time and a second reasoning model for closer review of flagged content, a change OpenAI engineer Tomer described during a briefing reported by TechCrunch.[2][6] OpenAI said screen video and microphone audio are not stored or used for training, but that it may retain a transcript, a text summary of the screen, or a record of Skydive's actions if safety checks flag a concern.[1][2][3][5][7][8] Mashable reported that OpenAI's own testing showed the new first safety layer caught a smaller share of harmful biology-related content, 90.3 percent, down from 94.6 percent for the system it replaces, while catching more cybersecurity- and biology-related content overall in the second layer.[2] Users can retake control at any time by moving the mouse, and can stop a session with an on-screen button, by pressing escape twice, or via a keyboard shortcut, with certain actions such as sending a message or permanently deleting files triggering a pause for review, according to OpenAI and multiple outlets.[1][2][3][5][7][8]",
+      "OpenAI said Skydive usage draws from existing ChatGPT and Codex allowances, with Business Premium and Pro 500 users able to use Skydive for five and 25 hours per week respectively at Default speed, or 2.7 hours per week on Pro 500's exclusive Fastest tier.[1][3] Engadget and Digital Trends additionally reported that Pro 100 and Pro 200 subscribers would get roughly five and ten hours per week respectively under the same assumption, figures not given in OpenAI's own post.[4][5] OpenAI presented Skydive as an accessibility tool, sharing a video of Danny Kurtzman and Steve Way, co-founders of disability-focused platform The Good Bad Things, using Skydive to edit video in Adobe Premiere Pro, with Way calling the experience “a gift” according to TechCrunch.[1][6] TechCrunch reported that Hileman said, “I think we're entering a completely new era where we are now faster than the keyboard and mouse.”[6]",
+      "Mashable noted that computer-use agents are not new, pointing to Anthropic's Claude 3.5 Sonnet computer use from October 2024, OpenAI's own Operator from January 2025, and products from Google and Microsoft, and reported that OpenAI's accuracy claim means Skydive is faster but not necessarily more accurate than its predecessor by OpenAI's own published testing.[2] The Verge reported that OpenAI said advancements in the GPT-6 model family, rather than any rival's, enabled Skydive's speed gains over previous computer-use systems from Anthropic, Perplexity, Google and Microsoft.[8] Technobezz reported that slow-loading websites, app rendering delays and app-imposed limits can still constrain how fast Skydive operates, a caveat OpenAI itself acknowledged.[1][7] The Verge reported that OpenAI's plan to bring Skydive to Windows was also reported by Bloomberg.[8]",
+    ],
+    keyDates: [
+      { date: "October 2025", what: "OpenAI acquired Software Applications Inc., whose team, including Ari Weinstein, later built Skydive, according to Mashable and SiliconANGLE." },
+      { date: "26 October 2026", what: "OpenAI released GPT-6.1 Terra, the model that powers Skydive, according to Mashable." },
+      { date: "14 December 2026", what: "OpenAI launched Skydive in the ChatGPT desktop app for macOS and held a livestream and press briefings, according to OpenAI and multiple outlets." },
+      { date: "14 December 2026", what: "OpenAI posted an announcement on social media platform X describing Skydive's rollout, as cited by Digital Trends." },
+      { date: "15 December 2026", what: "Technobezz reported on the rollout, noting Windows support and access for excluded regions are planned soon." },
+    ],
+    confirmed: [
+      "OpenAI launched Skydive on 14 December 2026 in the ChatGPT desktop app for macOS, letting users operate their computer by speaking or typing, rolling out to Pro users outside the EEA, UK and Switzerland and to all Business Premium users worldwide.",
+      "Skydive runs on GPT-6.1 Terra and streams continuous live video and audio to the model instead of the screenshot-based loop used by ChatGPT's earlier computer-use tool, with OpenAI reporting it is 17 to 26 times faster depending on tier.",
+      "OpenAI said it does not store screen video or microphone audio from Skydive sessions except transcripts, screen summaries or action logs kept when safety checks flag a concern.",
+      "OpenAI said Windows support for Skydive is planned but has no confirmed date.",
+    ],
+    unclear: [
+      "Sources give different usage-allowance breakdowns: OpenAI's own post and SiliconANGLE cite figures only for Business Premium and Pro 500 (5 and 25 hours), while Engadget and Digital Trends also cite Pro 100 and Pro 200 tiers not mentioned in OpenAI's post.",
+      "Mashable reported OpenAI said on its livestream that Plus and Business Standard users would get access \"over the holidays,\" a detail not present in OpenAI's own blog post or other outlets.",
+      "It is unclear from the sources whether Skydive's overall safety performance is better, worse or equivalent to the system it replaces, since OpenAI says the second safety layer catches more harmful content but Mashable reported the first layer's biology-content catch rate fell from 94.6 to 90.3 percent.",
+      "The exact timeline for Windows availability and access for Pro users in the EEA, UK and Switzerland was described only as \"soon\" by OpenAI, with no specific date given by any source.",
+    ],
+    sources: [
+      { name: "OpenAI — Meet Skydive", url: "https://openai.com/index/meet-skydive/", kind: "Official" },
+      { name: "Mashable — OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac (14 December 2026)", url: "https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt", kind: "Reporting" },
+      { name: "SiliconANGLE — OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac (14 December 2026)", url: "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/", kind: "Reporting" },
+      { name: "Digital Trends — OpenAI reveals Skydive, a new tool to let ChatGPT control your computer faster than a human (14 December 2026)", url: "https://www.digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human/", kind: "Reporting" },
+      { name: "Engadget — ChatGPT can now use your computer while you tell it what to do (14 December 2026)", url: "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/", kind: "Reporting" },
+      { name: "TechCrunch — OpenAI's Skydive offers high-speed voice-controlled computer use (14 December 2026)", url: "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/", kind: "Reporting" },
+      { name: "Technobezz — OpenAI Rolls Out Skydive for Voice Control of Mac Apps (15 December 2026)", url: "https://www.technobezz.com/news/openai-skydive-adds-voice-control-mac-apps", kind: "Reporting" },
+      { name: "The Verge — OpenAI claims ChatGPT will use your computer faster than you can with Skydive (14 December 2026)", url: "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-15", note: "First published." }],
+  },
+  {
     slug: "introducing-claude-managed-agents-for-amazon-bedrock",
     headline: "AWS and Anthropic launch Claude Managed Agents preview for Amazon Bedrock",
     standfirst:
