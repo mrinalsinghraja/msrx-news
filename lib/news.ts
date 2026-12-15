@@ -62,6 +62,50 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "google-s-new-gemini-agent-and-gemini-4-live-turn-ai",
+    headline: "Google rolls out new Gemini agent and upgraded Gemini Live, company says",
+    standfirst:
+      "Google said it began rolling out a new Gemini agent and upgraded Gemini Live on 14 December 2026, letting the AI assistant handle emails, scheduling, purchases and phone calls within one continuous conversation, free in the US, Canada, Australia and South Korea with wider Gemini Live features launching worldwide.",
+    category: "AI",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    place: "Gemini app, available in the United States, Canada, Australia and South Korea, with Gemini Live features launching worldwide",
+    body: [
+      "Google said it began rolling out a new Gemini agent on 14 December 2026, letting users of its Gemini app handle tasks such as scheduling, email and errands within one continuous conversation.[1][2][3] The company said the agent is available at no cost in the United States, Canada, Australia and South Korea on Android, iOS, web, macOS and Windows, with Google saying it plans to expand to more countries \"early next year.\"[1][2][5] Accessible through a new \"Agent\" tab, the feature keeps quick questions, ongoing plans and background errands in a single thread rather than separate sessions, according to Google and The Decoder.[1][2] Google said the agent delivers a \"tailored rundown\" each morning drawing on Gmail and Calendar, and otherwise stays quiet unless something needs attention, such as a bill coming due or a double-booked appointment.[1][3][7] Josh Woodward, vice president of Google Labs, Gemini app and AI Studio, said in a blog post that users \"can check live progress anytime in Activity\" and must confirm actions like payments with a voice or one-tap approval.[1][3]",
+      "Google said the agent can draft Gmail replies, research and compare prices across the web, sign into services using Google Password Manager with permission, and make purchases via Google Pay, with checkout on eligible products soon to use the Universal Commerce Protocol.[1][8] According to Google, the agent can also call local businesses on the user's behalf to request quotes or book appointments, and Engadget and TechCrunch reported this calling capability similarly.[1][4][8] SiliconANGLE reported that a future update will let the AI send text messages on a user's behalf and let users message the agent via iMessage, email and RCS text.[3] Google said it is rolling out, in beta soon on Android, a Google Messages connector letting the agent pull details from texts and help draft and send replies, a feature TechCrunch also reported.[1][8] Unite.AI reported that calls to local businesses are limited to the United States, Canada and Australia, and that Google Pay checkout is limited to the United States.[5]",
+      "Google said background web tasks run inside hardware-isolated virtual machines powered by Google Cloud's Agent Compute Engine, and Unite.AI reported the security architecture also screens external content for hidden prompt-injection instructions before and during planning.[1][5] Unite.AI reported the agent requires users to be at least 18 and sign in with a personal Google Account, with work, school and supervised accounts unsupported, and that it uses Google's Gemini 4 Hydrogen model with no manual model selector.[5] Alongside the agent, Google said it is launching new agentic capabilities in Gemini Live on Android and iOS, powered by a new Gemini 4 Live model, rolling out globally at no cost in more than 70 languages and dialects.[1][2] Google and SiliconANGLE both reported that Gemini 4 Live's time to first audio is more than three times shorter than its predecessor and that it performs better on multistep tasks.[1][3] Google said users can point a camera or share a screen so the agent can act on what it sees, such as inventorying storage bins into a Google Sheet, and that tasks continue running after a user ends the conversation, locks their phone or joins a meeting.[1][2][7]",
+      "Business Insider reported that Woodward described the new agent's advantage as its ability to work across Google's own apps, saying the company wants Gemini to be \"really great at just navigating across Google.\"[6] Engadget, Digital Trends and TechCrunch each reported the launch as Google's answer to Meta's Muse and OpenAI's agent products, variously named Dot, Dots and Instinct in their reporting.[4][7][8] Digital Trends reported that Meta's Muse offers similar shopping, travel-booking and email features, lets users create custom personas, is accessible via WhatsApp, and uses Stripe's Link for payments rather than Google Pay.[7] Business Insider reported that the Gemini agent evolved from an earlier Google product called \"Spark,\" which was rebranded as \"Tasks\" last month before being folded into the new agent.[6] TechCrunch noted that Google's lineup of overlapping agent products, including Gemini agent for enterprises and \"Minis\" avatars launched earlier in December 2026, has made it \"hard to know what agent is available where.\"[8]",
+    ],
+    keyDates: [
+      { date: "Earlier in 2026 (month not specified)", what: "Google launched an earlier version of the agent known as 'Spark,' according to Business Insider." },
+      { date: "November 2026 (exact date not specified)", what: "Spark was rebranded as 'Tasks,' Business Insider reported." },
+      { date: "Earlier in December 2026 (exact date not specified)", what: "Google launched 'Minis,' avatar-style assistants, TechCrunch reported." },
+      { date: "14 December 2026", what: "Google began rolling out the new Gemini agent and new agentic Gemini Live capabilities powered by Gemini 4 Live." },
+      { date: "Early 2027 (exact date not specified)", what: "Google said it plans to expand the Gemini agent to more countries." },
+    ],
+    confirmed: [
+      "Google began rolling out the new Gemini agent on 14 December 2026, free of charge in the United States, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, with wider country availability planned for early 2027.",
+      "The agent operates from a single continuous conversation in a new 'Agent' tab, connecting to Google apps such as Gmail, Calendar and Drive, and can take actions like drafting emails, making purchases and calling businesses with user permission.",
+      "Google simultaneously rolled out new agentic capabilities in Gemini Live, powered by a new Gemini 4 Live model, available globally on Android and iOS in more than 70 languages.",
+    ],
+    unclear: [
+      "Sources use different comparator names for rival AI agents—Engadget and Digital Trends cite OpenAI's 'Dot,' TechCrunch cites 'Instinct' and OpenAI's 'Dot,' while The Decoder cites OpenAI's 'Dots'—without clarifying whether these refer to the same or different products.",
+      "It is not stated when exactly the Google Messages connector beta will become available beyond Google and TechCrunch saying it is coming 'soon.'",
+      "Sources do not specify the exact timezone or time of day the rollout began on 14 December 2026.",
+    ],
+    sources: [
+      { name: "Google — Meet the new Gemini agent, built to stay steps ahead (14 December 2026)", url: "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/", kind: "Official" },
+      { name: "The Decoder — Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant (14 December 2026)", url: "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/", kind: "Reporting" },
+      { name: "SiliconANGLE — Google releases new Gemini agent, major Gemini Live upgrade (14 December 2026)", url: "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/", kind: "Reporting" },
+      { name: "Engadget — Google is taking a page from the Muse playbook with its new Gemini Agent (14 December 2026)", url: "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/", kind: "Reporting" },
+      { name: "Unite.AI — Google Begins Free Gemini Agent Rollout in Four Countries (14 December 2026)", url: "https://www.unite.ai/google-begins-free-gemini-agent-rollout-in-four-countries/", kind: "Reporting" },
+      { name: "Business Insider — Google's new Gemini AI agent is betting on a killer advantage over Meta's Muse (14 December 2026)", url: "https://www.businessinsider.com/google-gemini-agent-ai-ecosystem-advantage-gmail-2026-12", kind: "Reporting" },
+      { name: "Digital Trends — Google finally turns Gemini into a full-fledged AI agent that can handle your daily chores for free (14 December 2026)", url: "https://www.digitaltrends.com/computing/google-gemini-ai-agent-launch/", kind: "Reporting" },
+      { name: "TechCrunch — Google's new Gemini agent takes on Muse and Instinct (14 December 2026)", url: "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-15", note: "First published." }],
+  },
+  {
     slug: "introducing-claude-managed-agents-for-amazon-bedrock",
     headline: "AWS and Anthropic launch Claude Managed Agents preview for Amazon Bedrock",
     standfirst:
