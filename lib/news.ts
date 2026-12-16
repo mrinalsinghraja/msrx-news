@@ -62,6 +62,50 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "gemini-decision-2-a-frontier-decision-model",
+    headline: "Google releases Gemini Decision 2, a faster multimodal \\\"decision model\\\" for scoring rather than generating text",
+    standfirst:
+      "Google said it has released Gemini Decision 2, a decision model that returns probability scores for text, image, audio, video and PDF inputs instead of generating written answers, calling it faster and more accurate than its predecessor at the same price.",
+    category: "AI",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    place: "Google AI Studio and Gemini for business (Google Cloud); physical location not reported",
+    body: [
+      "Google said on 15 December 2026 that it has released Gemini Decision 2, a new “decision model” from Google DeepMind that returns probability scores for fixed questions about text, images, audio, video and PDFs rather than generating written responses.[1][2] The announcement was posted by Felix Yu, described as a principal scientist at Google DeepMind, and Sarah McCarthy, described as a product manager at Google DeepMind.[1][2][3] Google said the model is available immediately through the Gemini Decisions API in Google AI Studio and in public preview through Gemini for business on Google Cloud, at $0.10 per 1 million input tokens with no charge for output tokens, the same price as its predecessor, Gemini Decision 1.[1][2][4][7] Crypto Briefing reported that Gemini Decision 1 had debuted on 11 November 2026, about a month before the new release.[7]",
+      "Google said Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index with a score of 79, 13 points higher than before, and that end-to-end API latency has been lowered to 120 to 170 milliseconds.[1][2][3][6][7] The company said the largest gains are in multi-step reasoning, 256K long-context evaluation, rubric scoring, multilingual understanding and native multimodal tasks, and that a single request can include up to 1,000 yes/no, multiple-choice or rubric-scoring questions within a 262,144-token context window.[1][2][5][7] Talk Android reported Google's demonstrations included scanning 100 PDF agreements in under a second to flag 97 signed and three unsigned contracts, routing customer-support audio across categories such as Billing, IT, Shipping and Sales without a separate speech-to-text step, and running 10 parallel checks on a video to score 2,330 decisions in 9.7 seconds.[3][4][5][6] El-Balad.com noted that Google did not break out how much accuracy improves over Gemini Decision 1 in real deployments, describing this as an unresolved issue.[6]",
+      "Google said the Gemini Decisions API launched last month and that teams across Google and external developers have since scored more than 30 billion decisions through it.[1][2][3][5][7] Within Google, the company said YouTube uses the API to evaluate content-quality signals for its recommendation system, while the Google Shopping retrieval team uses it to favour reliable, competitively priced offers over listings with high shipping fees, reducing more than 10 quality preferences to a single assessment of whether an offer is good for buyers.[1][2][3][4][7] Outside Google, the company said early-access teams are using the model to triage mixed batches of documents, score customer calls from audio recordings, and grade the severity of issues in images and video.[1][2][4][5]",
+      "According to Unite.AI, moving from Gemini Decision 1 is not a drop-in change for applications that act on thresholds, because yes/no probabilities now span the full 0-to-1 range instead of 0.01 to 0.99, and Google's migration guidance recommends recalibrating cutoffs on labeled examples from an application's own traffic.[5] Unite.AI also reported that Google Cloud makes no data-residency commitment during the public preview, does not support customer-managed encryption keys, context caching, tools and function calling, batch inference or provisioned throughput, and that derived image and audio tokens can be cached in project-scoped memory for up to 24 hours, with some processed multimodal inputs cacheable on disk for up to 28 days for requests before 16 December 2026 at 12:00 a.m. PST.[5] Unite.AI reported that Google's developer guidance treats inputs as untrusted, since user-supplied text can attempt prompt injection, and recommends a human or secondary verification check for high-stakes actions such as payouts, refunds or access changes.[5]",
+      "Google said the model works with third-party frameworks including OpenRouter, LangChain, Vercel, LiteLLM, Pydantic AI, Pipecat, LiveKit and OpenCode, alongside its google-genai SDKs, and that existing users can migrate by updating their model code to gemini-decision-2 and following its migration guide.[1][2][3][4]",
+    ],
+    keyDates: [
+      { date: "11 November 2026", what: "Gemini Decision 1 and the Gemini Decisions API debut, according to Crypto Briefing." },
+      { date: "15 December 2026", what: "Google DeepMind announces the release of Gemini Decision 2 via its official blog." },
+      { date: "15 December 2026, 17:17 EST", what: "Crypto Briefing publishes its report on the launch." },
+      { date: "16 December 2026, 12:00 a.m. PST", what: "Cutoff cited by Unite.AI after which a disk-caching provision for multimodal inputs on global/EU endpoints no longer applies to new requests." },
+      { date: "16 December 2026", what: "Talk Android and El-Balad.com publish reports on the release." },
+    ],
+    confirmed: [
+      "Google released Gemini Decision 2 on 15 December 2026, available through the Gemini Decisions API in Google AI Studio and in public preview through Gemini for business, priced at $0.10 per 1 million input tokens with no charge for output tokens.",
+      "Google said Gemini Decision 2 ties for first place on the Artificial Analysis Decision Index with a score of 79, up 13 points, and lowers end-to-end API latency to 120-170 milliseconds.",
+      "Google said the Gemini Decisions API, launched the previous month, has been used by teams at Google and external developers to score more than 30 billion decisions, including at YouTube and Google Shopping.",
+    ],
+    unclear: [
+      "Google's own blog post does not state how much accuracy improves over Gemini Decision 1 in real-world deployments, which El-Balad.com described as an unresolved issue.",
+      "Sources do not report when the Gemini for business public preview will become generally available.",
+      "It is not reported whether Google plans to add the data-residency, caching, or feature limitations (such as tools and function calling) during or after the Gemini for business preview period.",
+    ],
+    sources: [
+      { name: "Google — Gemini Decision 2: A frontier decision model (15 December 2026)", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/", kind: "Official" },
+      { name: "Google DeepMind — Gemini Decision 2: A frontier decision model (15 December 2026)", url: "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/", kind: "Official" },
+      { name: "Talk Android — Gemini Decision 2: Google's Faster Decision Model (16 December 2026)", url: "https://www.talkandroid.com/540867-gemini-decision-2-google-decision-model/", kind: "Reporting" },
+      { name: "Blockchain News — Google Launches Gemini Decision 2 Model with Enhanced Accuracy and Speed (15 December 2026)", url: "https://blockchain.news/news/google-gemini-decision-2-launch", kind: "Reporting" },
+      { name: "Unite.AI — Google Releases Gemini Decision 2 for Probability (15 December 2026)", url: "https://www.unite.ai/google-releases-gemini-decision-2-for-probability-based-ai-decisions/", kind: "Reporting" },
+      { name: "El-Balad.com — Gemini 2 Decision Model: 79 on Artificial Analysis Decision Index (15 December 2026)", url: "https://www.el-balad.com/17076291", kind: "Reporting" },
+      { name: "Crypto Briefing — Google launches Gemini Decision 2 with a 13 (15 December 2026)", url: "https://cryptobriefing.com/google-launches-gemini-decision-2/", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-16", note: "First published." }],
+  },
+  {
     slug: "openai-launches-skydive-a-chatgpt-computer-use-tool",
     headline: "OpenAI launches Skydive, which it says lets ChatGPT operate a Mac more than 10 times faster",
     standfirst:
