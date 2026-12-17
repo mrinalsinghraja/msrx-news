@@ -80,7 +80,7 @@ export const stories: NewsStory[] = [
       { date: "2026-12-17", what: "Anthropic launches quick write beta for Claude desktop on Windows, Mac and Linux." },
       { date: "2026-12-17", what: "Anthropic launches live translation beta for Claude iOS and Android apps." },
       { date: "2026-12-17", what: "Anthropic expands voice mode languages from 15 to 50 and dictation languages from 23 to 60." },
-      { date: "2026-12-17", what: "Claude's official account posts a video demonstrating quick write on X." },
+      { date: "2026-12-17", what: "Claude's official account (@claudeai) posts about quick write on X." },
     ],
     confirmed: [
       "Anthropic launched the quick write beta feature on 17 December 2026, letting Claude desktop users dictate or have Claude draft text directly into other apps via a keyboard shortcut.",
