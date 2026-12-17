@@ -62,6 +62,46 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "claude-s-new-quick-write-feature-lets-you-dictate-text",
+    headline: "Anthropic launches Claude 'quick write' feature letting users dictate text into other apps",
+    standfirst:
+      "Anthropic has released a beta feature called quick write that lets Claude desktop users dictate or draft text directly into other apps, alongside a new live translation beta and expanded language support for voice and dictation, the company said.",
+    category: "AI",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    place: "Anthropic, San Francisco, California, U.S. (feature rolled out via Claude desktop and mobile apps)",
+    body: [
+      "Anthropic launched a beta feature called \"quick write\" on Wednesday, 17 December 2026, that lets users of its Claude desktop app dictate text directly into other desktop apps and websites, rather than copying dictation over from the Claude app itself.[1][2][3][4][5] The company said the feature works in \"almost any\" other app on Windows, Mac, and Linux, with exceptions for terminals, password managers and password fields.[1][2][3][4] To use it, a person clicks a text field in another app, such as an email draft or a Slack message, and holds a keyboard shortcut while speaking; a second shortcut tells Claude to draft the text itself rather than transcribe word for word, and users can also ask Claude to shorten or change the tone of selected text.[1][2][3][4][5] An Anthropic spokesperson told ZDNET that Claude will \"tidy up\" sentence cutoffs and does not send messages on the user's behalf.[3] The beta is available now for Free, Pro, Max and Ultra plan users, but not yet for Team or Enterprise plans, and requires Claude Desktop version 19.28495.0 or later on macOS 14 or later, Windows, or Linux with X11 (Wayland is not supported), according to Unite.AI.[2][4]",
+      "On privacy, Anthropic said quick write \"only listens while you hold the shortcut\" and \"doesn't take screenshots,\" and that if Claude needs to read text in a window that has not been selected, it asks first unless the user has set it to always allow that app or site.[1][3][4] The company said audio dictated through the feature is not stored, though requests and cleaned-up dictations are saved as text and count toward usage limits, and are not used to train its models unless flagged for a safety review under Anthropic's usage policy.[1][2][3][5] ZDNET reported an Anthropic spokesperson said flagged conversations help the company detect more harmful content.[3] Because the feature produces plain text, formatting in any text a user selects for editing is lost, and Anthropic has advised users to check Claude's output because it can make mistakes and on-screen text can influence its responses, according to Unite.AI.[2]",
+      "Alongside quick write, Anthropic launched a live translation beta for the Claude iOS and Android apps, available to Pro, Max and Ultra subscribers, in which two people speaking different languages share one phone that displays and speaks each translation in turn.[1][2][4][5] Anthropic expanded the number of languages supported by Claude's voice mode from 15 to 50, and dictation support from 23 to 60 languages, with support for languages other than English still in beta, according to 9to5Mac and TechCrunch.[1][2][4][5] Pro, Max, Ultra and Team users can now also give Claude tasks by voice, such as building documents, presentations or spreadsheets, and keep talking to Claude while those tasks are completed, including via CarPlay, per Unite.AI and 9to5Mac.[2][4][5] Anthropic has told live-translation users to inform the other speaker that an AI is translating and has warned against relying on the feature for medical, legal or emergency situations because translations can be wrong, according to Unite.AI.[2]",
+      "TechCrunch reported that the launch came in a week when OpenAI had released its Skydive computer-use tool, Google had released its first full-duplex voice model, and Meta had opened its Muse Realtime Speech-to-speech model via API.[5] ZDNET reported that Anthropic had launched voice conversations in Claude Code earlier the same week, and it described quick write as a tool \"geared toward those who both prefer Claude and dislike typing,\" writing that the feature \"frames it more as a tool for shorter emails and chats than dictating an entire article from scratch\" and naming Wispr Flow as an alternative some of its writers use for longer dictation.[3]",
+    ],
+    keyDates: [
+      { date: "2026-12-17", what: "Anthropic launches quick write beta for Claude desktop on Windows, Mac and Linux." },
+      { date: "2026-12-17", what: "Anthropic launches live translation beta for Claude iOS and Android apps." },
+      { date: "2026-12-17", what: "Anthropic expands voice mode languages from 15 to 50 and dictation languages from 23 to 60." },
+      { date: "2026-12-17", what: "Claude's official account posts a video demonstrating quick write on X." },
+    ],
+    confirmed: [
+      "Anthropic launched the quick write beta feature on 17 December 2026, letting Claude desktop users dictate or have Claude draft text directly into other apps via a keyboard shortcut.",
+      "Anthropic said quick write does not take screenshots, does not store audio, and that dictated requests are not used for model training unless flagged for safety review.",
+      "Anthropic simultaneously launched a live translation beta for Claude's iOS and Android apps and expanded voice mode and dictation language support.",
+    ],
+    unclear: [
+      "The exact mechanism and threshold for Anthropic's safety-review flagging of dictated content was not detailed in the sources.",
+      "Sources did not state when quick write or live translation will leave beta or become available to Team and Enterprise plan users.",
+      "It is not reported how many users have access to or have tried the features since launch.",
+    ],
+    sources: [
+      { name: "The Verge — You can use Claude to dictate text in other apps and websites now (17 December 2026)", url: "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation", kind: "Reporting" },
+      { name: "Unite.AI — Anthropic Launches Claude Quick Write and Live Translation in Beta (17 December 2026)", url: "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/", kind: "Reporting" },
+      { name: "ZDNet — Claude's new 'quick write' feature lets you dictate text in almost any app - how to try it (17 December 2026)", url: "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/", kind: "Reporting" },
+      { name: "9to5Mac — Claude dictation on Mac now works in almost any app (17 December 2026)", url: "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone", kind: "Reporting" },
+      { name: "TechCrunch — Claude will now let you trigger tasks and write emails by voice (17 December 2026)", url: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-18", note: "First published." }],
+  },
+  {
     slug: "google-has-agreed-to-pay-1-billion-to-settle-ftc-case",
     headline: "Google agrees to pay $1 billion to settle FTC case over Gemini AI and children's privacy",
     standfirst:
