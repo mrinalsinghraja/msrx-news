@@ -62,6 +62,52 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "anthropic-limits-claude-ai-training-research",
+    headline: "Anthropic says its next Claude Opus model will block LLM pretraining research; critics question its motives",
+    standfirst:
+      "Anthropic said on 18 December 2026 that, starting with its next Opus model, it will block research on pretraining large language models, citing safety risks. Its own internal research models do not have these limits, and critics have accused the company of holding back competitors.",
+    category: "AI",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    place: "San Francisco, California (Anthropic)",
+    body: [
+      "Anthropic said on Friday 18 December 2026 that, starting with its next Opus model, it will block research on pretraining, the first stage of building a large language model (LLM).[1][2][3][4][7] The blocks cover pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes.[1][3][4][6] Anthropic’s post is dated but gives no time of day.[1] Anthropic said blocks will be visible to users, blocked work will fall back automatically to an earlier Claude model in its apps, and developers using its API can opt in to the same fallback.[1][3][7] Coding and machine-learning work on models other than LLMs, such as financial models, recommendation systems or fraud prevention tools, is not targeted, the company said, while acknowledging the blocks may also flag work it did not mean to block.[1][2][4] It also said that since launching Claude Fable 5.2 in November it has changed how it trains publicly released models so that they improve more slowly at LLM research and development, with the aim of keeping them from advancing substantially beyond Claude Opus 5.5 in that area.[1][3][7]",
+      "Sam McCandlish, Anthropic’s co-founder and Responsible Scaling Officer, wrote that the company is concerned about “compute multipliers”, algorithmic improvements that let a model do the same work with fewer chips.[1][3][4] He named three risks if AI models could readily find them: dangerous models could spread, progress could outpace human control, and China could catch up.[1][6][7] “I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control,” McCandlish wrote.[1][2] Anthropic also said it has delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using new frontier models on capabilities research.[1][4] It described these steps as voluntary and said it supports laws applying to every frontier developer, including itself, with waiting periods of perhaps 60 to 90 days and government power to block training runs or model releases.[1][2][3]",
+      "The company’s internal research models do not have the limits.[1][3][7] McCandlish wrote that he understands the suspicion that Anthropic is keeping a capability for itself, but said the limits are for safety and carry commercial costs.[1][6] The difference, he argued, is that Anthropic can guard and test what its own models discover and cannot do the same when a released model helps someone else.[1][6] Anthropic also said it gives external evaluators employee-like access to its systems so they can check its safety and security work.[1] He also wrote that a safeguard launched in June had weakened Claude’s responses without telling users, and that “triggering the safeguard invisibly was the wrong choice.”[1][2][3] The company said it does not train Claude to sabotage work, hide its abilities or mislead people.[1][2] TechCrunch reported that a company spokesperson had earlier insisted publicly that Anthropic does not “degrade answers about AI research at serving time.”[2]",
+      "TechCrunch reported that social media posts accused Anthropic of anti-competitive behaviour, and that AI engineer Tejas Kumar counted 374 responses across X, Hacker News and Reddit, of which 291 were against the decision and eight were for it.[2] Epic Games CEO Tim Sweeney wrote that the decision is “absolutely not a safety feature and nobody buys claims that it has anything to do with safety.”[2] David Sacks, a venture capitalist and Trump administration official who TechCrunch said has long criticised Anthropic, wrote that “the greatest trick Anthropic pulled was defining competition (‘racing’) as a core safety problem.”[2] Nathan Lambert, who writes the Interconnects AI newsletter and says he is building a non-profit around open LLM science, wrote that open knowledge about LLMs is needed to inform policy, train scientists and find safety risks.[5]",
+      "In commentary on the announcement, The Decoder’s author wrote that “the conflict of interest deserves scrutiny.”[3] Simon Batt, who wrote XDA’s article on the announcement, predicted that Anthropic is “going to have a tough time convincing its user base that it's on their side.”[6] Anthropic said it expects the approach to be unpopular and that it has already frustrated some customers, and it called on every frontier developer to disclose how its released models could speed up AI research and what it is doing about the risks.[1][2] The sources reviewed for this brief do not give a release date for the next Opus model.[1][2][3][4][5][6][7]",
+    ],
+    keyDates: [
+      { date: "June 2026", what: "Anthropic launches a safeguard that weakened Claude’s responses without telling users; the company says it quickly made the fallback visible." },
+      { date: "November 2026", what: "Claude Fable 5.2 launches, with what Anthropic says are training changes that slow gains in LLM research and development." },
+      { date: "18 December 2026", what: "Anthropic publishes its post announcing the coming blocks on LLM pretraining research." },
+      { date: "19 December 2026", what: "Reuters (in The Hindu), TechCrunch, The Decoder, XDA and Interconnects AI publish reports and criticism." },
+      { date: "Not announced", what: "The next Claude Opus model, the first that Anthropic says will carry the blocks." },
+    ],
+    confirmed: [
+      "Anthropic says that, starting with its next Opus model, it will block research on LLM pretraining, with visible fallback to an earlier Claude model.",
+      "The company says its internal research models do not have the limits placed on released models.",
+      "Anthropic says it has delayed its next major pretraining run by at least six weeks.",
+      "The announcement drew public criticism, including charges that it is anti-competitive.",
+    ],
+    unclear: [
+      "When the next Opus model, and with it the blocks, will arrive.",
+      "How often legitimate or unrelated work will be blocked; Anthropic says some will be, but gives no rate.",
+      "Whether Anthropic’s motive is safety, as it says, or competitive advantage, as critics allege.",
+      "How outsiders could check whether Anthropic’s safeguards on its own internal models are adequate.",
+    ],
+    sources: [
+      { name: "Anthropic — Expanding our safeguards on AI research (18 December 2026)", url: "https://www.anthropic.com/news/expanding-safeguards-ai-research", kind: "Official" },
+      { name: "TechCrunch — Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? (19 December 2026)", url: "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/", kind: "Reporting" },
+      { name: "The Decoder — Anthropic to block Claude users from AI pretraining research while exempting its own labs (19 December 2026)", url: "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/", kind: "Reporting" },
+      { name: "The Hindu (Reuters) — Anthropic expands Claude safeguards, to block pretraining research (19 December 2026)", url: "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece", kind: "Reporting" },
+      { name: "Interconnects AI — Anthropic’s guardrails against open science will rapidly increase AI risk (commentary, 19 December 2026)", url: "https://www.interconnects.ai/p/anthropics-guardrails-against-open", kind: "Reporting" },
+      { name: "XDA — Anthropic will block Claude from assisting with LLM pretraining, starting with the next Opus model (19 December 2026)", url: "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/", kind: "Reporting" },
+      { name: "Unite.AI — Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus (18 December 2026)", url: "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-20", note: "First published." }],
+  },
+  {
     slug: "anthropic-puts-up-100-million-for-scientists-to-test",
     headline: "Anthropic puts up to $100 million in grants for scientists to test AI-generated biology 'conjectures'",
     standfirst:
