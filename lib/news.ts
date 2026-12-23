@@ -62,6 +62,49 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "google-admits-that-far-fewer-people-click-through-to",
+    headline: "Google deletes blog post admitting AI search sends 'far fewer' clicks to source websites",
+    standfirst:
+      "Google published, then deleted, a Google Cloud blog post in which two of its employees said \"far fewer people click through to see the source\" under AI search, a statement the company later called an \"editorial lapse\" that did not reflect Search's official guidance.",
+    category: "AI",
+    published: "2026-12-24",
+    updated: "2026-12-24",
+    place: "Mountain View, California, United States — Google Cloud blog",
+    body: [
+      "Google published a blog post on its Google Cloud site on 15 December 2026 stating that \"far fewer people click through to see the source\" when AI search features and AI-enabled search engines answer a query.[1][2][3][4][5] The post, titled \"Is your website AI-crawler ready? How to optimize content so bots can read it,\" was written by Vinod Muralidhar, described as a group product manager for Cloud CDN, and Mike Hansen, an enterprise customer engineer.[3][4][5] It said the decades-old \"contract between websites and crawlers\" — in which a bot indexed a page and sent a human to click a link — \"is breaking\" because AI answer engines \"ingest page content directly, summarize it, and hand the user one answer.\"[1][3][4][5] Barry Schwartz of Search Engine Roundtable reported spotting the post, and The Next Web said he found it on a Sunday, which fell on 20 December 2026.[3][5]",
+      "Google removed the post on 21 December 2026, according to Search Engine Roundtable, and its URL began returning an error page, The Next Web reported.[2][3][5] A Google spokesperson told TechCrunch, as quoted by Engadget, Search Engine Roundtable, The Verge and The Next Web, that the post \"was written by our Cloud Networking team for customers focused on specific AI agent crawling use cases, but it was framed too broadly and didn't reflect Google Search's guidance,\" and that the company was \"sorry for the editorial lapse.\"[1][3][4][5] The Verge said its statement came from Google spokesperson Laura Wheeler, who added that \"Search drives significant traffic to millions of websites.\"[4] Android Authority reported the post was originally published on 15 December and retrieved it via the Wayback Machine after its removal.[2]",
+      "The admission contrasted with Google's earlier public statements on the issue, according to The Verge and The Next Web.[4][5] The Verge noted that Google Search head Liz Reid said in August 2025 that search traffic to websites had remained \"relatively stable,\" and that Google chief executive Sundar Pichai said in a Decoder interview that he \"very much\" disagreed that so-called \"Google Zero\" — a scenario where AI tools replace click-through traffic — was happening.[4] The Next Web reported that this month Google added AI click data to Search Console and said its AI features send billions of clicks to the web every week.[5] Engadget reported that studies have indicated up to an 80 percent decrease in clickthroughs tied to AI summaries, and noted Google has previously called such studies flawed.[1][3]",
+      "The Next Web reported that publisher Reach, which owns the Daily Mirror, said its Google traffic fell 46 percent in a year during which it cut 220 editorial jobs, and that Google now pays about 100 publishers in a pilot when their content feeds its AI answers.[5] Engadget and The Next Web both linked the episode to a legal dispute involving Penske Media Corporation, which sued Google alleging it used monopoly power to force publishers to keep content accessible to AI Overviews.[1][5] The Next Web reported that US District Judge Amit Mehta dismissed Penske's and Chegg's antitrust suits over AI Overviews on 30 September 2026, writing that \"an expectation is not an agreement\" and that publishers' expectation of traffic was \"simply how a general search engine works.\"[5] Engadget reported Penske is appealing that dismissal, and both Engadget and The Next Web said Google's own use of the word \"contract\" could feature in that appeal.[1][5]",
+    ],
+    keyDates: [
+      { date: "30 September 2026", what: "US District Judge Amit Mehta dismissed Penske Media's and Chegg's antitrust suits against Google over AI Overviews, per The Next Web." },
+      { date: "15 December 2026", what: "Google Cloud published a blog post by Vinod Muralidhar and Mike Hansen saying far fewer people click through to sources under AI search." },
+      { date: "20 December 2026", what: "Barry Schwartz of Search Engine Roundtable reported spotting and publicizing the post." },
+      { date: "21 December 2026", what: "Google removed the blog post, according to Search Engine Roundtable and The Next Web." },
+      { date: "22 December 2026", what: "Google told TechCrunch the post was an \"editorial lapse\"; The Verge, Android Authority and The Next Web reported on the statement." },
+    ],
+    confirmed: [
+      "A Google Cloud blog post published on 15 December 2026 by Vinod Muralidhar and Mike Hansen stated that \"far fewer people click through to see the source\" under AI search and that the \"contract\" between websites and crawlers \"is breaking.\"",
+      "Google removed the post around 21 December 2026 and told TechCrunch it was an \"editorial lapse\" by its Cloud Networking team that \"didn't reflect Google Search's guidance.\"",
+      "The admission contrasted with earlier statements by Google, including Liz Reid's August 2025 claim of \"relatively stable\" search traffic and Sundar Pichai's rejection of the \"Google Zero\" concept.",
+      "The episode coincides with ongoing litigation involving Penske Media Corporation over AI Overviews and publisher traffic, which Penske is appealing after a September 2026 dismissal.",
+    ],
+    unclear: [
+      "Sources do not state exactly when Google removed the post down to a precise time, only naming 21 December 2026 as the date reported by Search Engine Roundtable and The Next Web.",
+      "It is not reported whether the statistic about an 80 percent drop in clickthroughs, cited by Engadget, came from a specific named study or from Google itself.",
+      "Sources do not clarify whether Google's Search Relations team has issued or plans to issue separate, specific guidance replacing the deleted Cloud post's claims.",
+      "It is unclear from the sources what effect, if any, the deleted post will have on Penske Media's pending appeal of the dismissed antitrust suit.",
+    ],
+    sources: [
+      { name: "Engadget — Google admits that 'far fewer people click through to see the source' in search thanks to AI (22 December 2026)", url: "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/", kind: "Reporting" },
+      { name: "Android Authority — Google deletes blog post admitting AI search is driving fewer clicks to websites (23 December 2026)", url: "https://www.androidauthority.com/google-ai-search-website-traffic-deleted-blog-post-3749537/", kind: "Reporting" },
+      { name: "Search Engine Roundtable — Google Writes: Far Fewer People Click Through To See The Source (20 December 2026)", url: "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html", kind: "Reporting" },
+      { name: "The Verge — Google admits AI search is making ‘far fewer people’ visit websites (22 December 2026)", url: "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites", kind: "Reporting" },
+      { name: "The Next Web — Google blames editorial lapse for deleted post on AI search clicks (22 December 2026)", url: "https://thenextweb.com/news/google-deleted-post-ai-search-far-fewer-clicks-editorial-lapse", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-24", note: "First published." }],
+  },
+  {
     slug: "moonshot-s-kimi-k3-2-flash-matches-pro-in-benchmarks",
     headline: "Moonshot AI launches Kimi K3.2 Flash, which benchmarking firm Artificial Analysis says matches K3.1 Pro's score but uses far more tokens",
     standfirst:
