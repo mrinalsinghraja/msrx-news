@@ -81,7 +81,7 @@ export const stories: NewsStory[] = [
       { date: "15 December 2026", what: "Google Cloud published a blog post by Vinod Muralidhar and Mike Hansen saying far fewer people click through to sources under AI search." },
       { date: "20 December 2026", what: "Barry Schwartz of Search Engine Roundtable reported spotting and publicizing the post." },
       { date: "21 December 2026", what: "Google removed the blog post, according to Android Authority, which credited Search Engine Land." },
-      { date: "22 December 2026", what: "Google told TechCrunch the post was an \"editorial lapse\"; The Verge and The Next Web reported on the statement." },
+      { date: "22 December 2026", what: "The Verge added a statement from Google spokesperson Laura Wheeler; Engadget and The Next Web reported Google's statement to TechCrunch calling the post an 'editorial lapse.'" },
     ],
     confirmed: [
       "A Google Cloud blog post published on 15 December 2026 by Vinod Muralidhar and Mike Hansen stated that \"far fewer people click through to see the source\" under AI search and that the \"contract\" between websites and crawlers \"is breaking.\"",
