@@ -62,6 +62,48 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "france-s-mistral-says-security-incident-hit-sandboxes",
+    headline: "Mistral AI confirms security incident affected Vibe coding sandboxes in early November 2026",
+    standfirst:
+      "Mistral AI has told customers that an unidentified intruder accessed a limited number of its Vibe cloud sandboxes in early November 2026, potentially exposing source code, uploaded files and session data, though the French company says it cannot confirm exactly what was taken.",
+    category: "Security",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    place: "Paris, France",
+    body: [
+      "Mistral AI, a Paris-based artificial intelligence company, has disclosed that an unidentified third party gained unauthorized access to a limited number of the cloud sandboxes behind its Vibe coding and office assistant.[1][2][3][4][5] The company said the intrusion reached only sandboxes created on 3 and 4 November 2026 that were active during the attack, and that environments created before or after were not reached.[2][4][5] Mistral told customers it could not confirm precisely which data was present in each sandbox or what was actually copied.[2][4][5] Depending on usage, the company said potentially exposed material could include source code pulled from connected GitHub repositories, files uploaded to Vibe, and the content and history of Vibe sessions, including any credentials or API keys contained in them.[1][2][4][5]",
+      "Mistral began notifying affected customers by email on 24 December 2026, and the breach became public on 27 December 2026, a Sunday.[1][2][3][4][5] A Mistral spokesperson told BleepingComputer the incident affected “a very minor part of our infrastructure” and that “the unauthorized third-party access was contained within hours: stolen credentials were revoked and all affected sandbox environments decommissioned.”[4] The company said affected customers were being notified directly and that an independent investigation was conducted with the relevant authorities.[4] Mistral confirmed the incident to AFP and, separately, in a statement reported by Reuters.[2][5] Arise News reported that Mistral described the affected systems as research sandboxes used by researchers to experiment with and evaluate new models.[3]",
+      "Mistral has not disclosed how the attacker gained access, when the intrusion was detected, how many customers were affected, or who was responsible.[2][3][4][5] The Next Web reported that Mistral's public security advisories page made no mention of the breach as of the Monday after disclosure, and that the company did not immediately respond to a Reuters request for comment.[5] Mistral advised affected users to rotate or replace any credentials or secrets stored in a compromised sandbox and to watch their accounts for unusual activity.[1][2][4][5]",
+      "This is the second security incident Mistral has disclosed in 2026.[1][2][3][4] BleepingComputer reported that in May 2026 Mistral confirmed threat actors had compromised a codebase management system as part of the Mini Shai-Hulud software supply-chain campaign claimed by the TeamPCP extortion gang.[4] SecurityWeek reported that the May breach resulted in unauthorized access to some of Mistral's code repositories.[2] Crypto Briefing also referred to a previously reported supply-chain compromise affecting Mistral in May 2026.[1] Mistral told BleepingComputer at the time that the attackers had contaminated some of its software development kit packages but did not compromise hosted services, managed user data, or its research and testing environments.[4] BleepingComputer reported Mistral reached a $24 billion valuation in late 2026, while The Next Web reported the company raised a €3 billion Series D round in September 2026 at a valuation of more than €21 billion.[4][5] Arise News separately reported that France had backed a €229 million loan for a Mistral AI computing facility and that Samsung led a $3.5 billion funding round for the company.[3]",
+    ],
+    keyDates: [
+      { date: "April 2023", what: "Mistral AI founded by former Google DeepMind and Meta researchers, according to BleepingComputer." },
+      { date: "September 2026", what: "Mistral raised a €3 billion Series D round at a valuation of more than €21 billion, per The Next Web." },
+      { date: "May 2026", what: "Mistral confirmed a separate breach of a codebase management system tied to the Mini Shai-Hulud supply-chain attack." },
+      { date: "3–4 November 2026", what: "Unauthorized third party accessed a limited number of Vibe sandboxes active during that period, Mistral said." },
+      { date: "24 December 2026", what: "Mistral began emailing affected customers about the incident." },
+      { date: "27 December 2026", what: "Mistral publicly confirmed the breach, in statements reported by AFP and Reuters." },
+    ],
+    confirmed: [
+      "Mistral AI disclosed that an unidentified third party accessed a limited number of its Vibe sandboxes created on 3 and 4 November 2026, with the intrusion contained within hours and stolen credentials revoked and affected sandboxes decommissioned.",
+      "Mistral began notifying affected customers by email on 24 December 2026 and the breach was publicly confirmed on 27 December 2026, with the company saying it could not confirm precisely what data was present in each sandbox or what was copied.",
+      "This is the second security incident Mistral has disclosed in 2026, following a May 2026 supply-chain compromise linked to the Mini Shai-Hulud campaign.",
+    ],
+    unclear: [
+      "Sources do not state how the attacker gained access to the Vibe sandboxes, when the intrusion was first detected, or who was responsible.",
+      "The number of customers or sandboxes affected has not been disclosed, and reported company valuation figures differ between a $24 billion figure cited by BleepingComputer and a Series D valuation of more than €21 billion reported by The Next Web.",
+      "It is unclear whether any stolen credentials, API keys or GitHub access tokens were actually used by an attacker, as no public evidence of misuse has been reported.",
+    ],
+    sources: [
+      { name: "Crypto Briefing — Mistral AI says intruder accessed Vibe sandboxes, scope of customer data exposure unclear (28 December 2026)", url: "https://cryptobriefing.com/mistral-ai-vibe-sandboxes-intruder-access/", kind: "Reporting" },
+      { name: "SecurityWeek — Mistral AI Discloses Security Breach Affecting Vibe Users (28 December 2026)", url: "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/", kind: "Reporting" },
+      { name: "Arise News — Mistral AI Reports Security Incident Affecting Research Environments (28 December 2026)", url: "https://www.arise.tv/mistral-ai-reports-security-incident-affecting-research-environments/", kind: "Reporting" },
+      { name: "BleepingComputer — Mistral AI discloses breach, asks users to rotate credentials (28 December 2026)", url: "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/", kind: "Reporting" },
+      { name: "The Next Web — Mistral confirms security incident hit Vibe sandboxes in early November (28 December 2026)", url: "https://thenextweb.com/news/mistral-vibe-sandbox-security-incident", kind: "Reporting" },
+    ],
+    updates: [{ date: "2026-12-29", note: "First published." }],
+  },
+  {
     slug: "google-admits-that-far-fewer-people-click-through-to",
     headline: "Google deletes blog post saying AI search sends 'far fewer' clicks to source websites",
     standfirst:
