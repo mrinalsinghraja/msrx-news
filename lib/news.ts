@@ -62,6 +62,51 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "nsa-names-encryption-algorithms-to-replace-first",
+    headline: "NSA and four other US agencies name the encryption algorithms to replace first, citing AI labs' mathematical discoveries",
+    standfirst:
+      "Five US agencies on 30 December 2026 listed P-256, Ed25519 and other widely used algorithms for accelerated replacement, saying discoveries by US AI labs pose a risk to some public-key cryptography, and the US standards institute NIST brought forward its deadlines.",
+    category: "Security",
+    published: "2026-12-31",
+    updated: "2026-12-31",
+    place: "Washington, United States",
+    body: [
+      "Five US agencies, including the National Security Agency (NSA), published a joint statement on 30 December 2026 naming the cryptographic algorithms that the private sector should move off first in favour of post-quantum cryptography, or PQC, meaning replacements designed to withstand quantum computers.[1][4][5] The other signatories are the Office of the Director of National Intelligence, the Office of the National Cyber Director, the Cybersecurity and Infrastructure Security Agency and the National Institute of Standards and Technology (NIST).[1] The statement said the US government had determined that mathematical discoveries by US frontier AI labs, which it calls “frontier SI labs”, pose a risk to some traditional public-key cryptography, and that the call to migrate should be treated with “an increased sense of urgency and prioritization”.[1][4]",
+      "The list has four groups: the Digital Signature Algorithm (DSA), deprecated Diffie-Hellman groups such as IKE groups 22, 23 and 24, pairing-based elliptic-curve cryptography, and prime-field elliptic curves other than P-384 and P-521, with P-256 and Ed25519 given as examples.[1][4][6] The agencies said the first three are the most vulnerable and should be “mitigated immediately”, and that elliptic-curve cryptography should be transitioned quickly.[1][4] Reuters reported that P-256 is used, among other things, to encrypt traffic between internet users and many of the websites they visit.[3] RSA is not on the list, although NIST's revised schedule still deprecates it after 31 December 2028.[2][5]",
+      "NIST said elliptic curves smaller than 384 bits, including P-256 and Ed25519, are now deprecated, and it will disallow them after 31 December 2027, except for verifying signatures and recomputing keys for information that is already protected.[2][4] It plans to generally disallow quantum-vulnerable public-key algorithms after 31 December 2032.[2][4] NIST cited both continued progress toward a quantum computer able to break cryptography and the advances disclosed by the AI labs, and said it remains confident in the security of its post-quantum standards.[2][4] The Hacker News reported that the dates set what NIST approves under its guidelines and are not a blanket legal deadline.[4]",
+      "Neither the statement nor NIST's announcement describes the discoveries or names the labs.[1][2][4] OpenAI and Anthropic had reported earlier in December that they independently found weaknesses using unreleased models, according to ITdaily, and The Decoder reported that mathematical research by the two companies helped prompt the warnings.[5][6] A senior US administration official, speaking to reporters on condition of anonymity, said the new list did not mean the threat had escalated since a first warning on 2 December, according to Reuters.[3] In that first warning, three of the agencies had assessed that the advances “do not present an immediate and widespread threat” to the cryptography in use.[4]",
+      "Matthew Green, a computer science professor at Johns Hopkins University, told Axios that cryptographers know of no public attack that breaks DSA with commonly used key lengths, according to ITdaily, and said the urgent tone may indicate that the NSA knows more.[5] Reuters reported that recent research on P-256 falls far short of a practical attack, and quoted Bart Preneel, a professor at KU Leuven in Belgium, who said it shows codebreaking advances accelerating: “This represents substantial progress in a short time”.[3] In the United Kingdom, Richard Horne, chief executive of the National Cyber Security Centre, said the US update “does not change the calculus on PQC migration” and urged organisations with high-value data or critical systems to keep working to the centre's own timeline, which has the highest-priority work done by 1 January 2031.[4][7]",
+    ],
+    keyDates: [
+      { date: "June 2026", what: "President Trump signed Executive Order 14412, “Securing the Nation Against Advanced Cryptographic Attacks”, according to the joint statement." },
+      { date: "2 December 2026", what: "The NSA, CISA and ONCD first warned that AI labs' discoveries affect some cryptography in use, without naming the algorithms." },
+      { date: "30 December 2026", what: "Five US agencies named the algorithms to migrate first, and NIST published a faster transition schedule." },
+      { date: "31 December 2027", what: "After this date, NIST disallows elliptic curves below 384 bits, apart from legacy uses such as verifying signatures." },
+      { date: "1 January 2031", what: "UK National Cyber Security Centre target for completing the highest-priority migration actions." },
+      { date: "31 December 2032", what: "After this date, NIST plans to generally disallow quantum-vulnerable public-key algorithms." },
+    ],
+    confirmed: [
+      "On 30 December 2026 the ODNI, ONCD, NSA, CISA and NIST jointly named DSA, deprecated Diffie-Hellman groups, pairing-based elliptic-curve cryptography and prime-field elliptic curves other than P-384 and P-521 for accelerated migration to post-quantum cryptography.",
+      "The agencies said discoveries by US frontier AI labs pose a risk to some traditional public-key cryptography.",
+      "NIST revised its schedule: elliptic curves below 384 bits are deprecated now and disallowed, with legacy exceptions, after 31 December 2027.",
+    ],
+    unclear: [
+      "The agencies have not published what the AI labs discovered or how close any of it is to a working attack on the listed algorithms.",
+      "Reuters reported that a senior administration official did not address a question about whether US adversaries had been observed cracking any of the algorithms.",
+      "The statement does not name the labs; the links to OpenAI and Anthropic come from news reporting and the companies' earlier announcements as described there.",
+    ],
+    sources: [
+      { name: "NSA — USG Follow-Up Joint Statement on Post-Quantum Cryptography (30 December 2026)", url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/", kind: "Official" },
+      { name: "NIST — Accelerating Cryptographic Algorithm Transition Timelines (30 December 2026)", url: "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition", kind: "Official" },
+      { name: "Reuters via The Hindu — After weeks of speculation, NSA identifies vulnerable cryptographic algorithms (31 December 2026)", url: "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece", kind: "Reporting" },
+      { name: "The Hacker News — NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries (31 December 2026)", url: "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html", kind: "Reporting" },
+      { name: "ITdaily — NSA names encryption algorithms at risk from AI lab discoveries (31 December 2026)", url: "https://itdaily.com/news/security/encryption-algorithms-risk-ai-nsa/", kind: "Reporting" },
+      { name: "The Decoder — Washington's latest encryption warning names the algorithms companies should replace first (31 December 2026)", url: "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/", kind: "Reporting" },
+      { name: "National Cyber Security Centre — NCSC statement on algorithms requiring post-quantum cryptography migration (30 December 2026)", url: "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration", kind: "Official" },
+    ],
+    updates: [{ date: "2026-12-31", note: "First published." }],
+  },
+  {
     slug: "france-s-mistral-says-security-incident-hit-sandboxes",
     headline: "Mistral AI confirms security incident affected Vibe coding sandboxes in early November 2026",
     standfirst:
