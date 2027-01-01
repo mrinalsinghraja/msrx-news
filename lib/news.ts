@@ -62,6 +62,47 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "river-ai-releases-cutting-edge-river-1-base-model",
+    headline: "River AI releases open-weight River-1-Base model, says four-person team built it in about 60 days",
+    standfirst:
+      "River AI Inc. on 31 December 2026 released River-1-Base, a 2.66-trillion-parameter open-weight language model the company says was built by a four-person team in about 60 days for roughly $7.5 million, with reporters noting the performance claims and a key comparator benchmark rely on the company's own figures.",
+    category: "AI",
+    published: "2027-01-01",
+    updated: "2027-01-01",
+    place: "Palo Alto, California, United States",
+    body: [
+      "River AI Inc. released River-1-Base on 31 December 2026, an open-weight foundation language model with 2.66 trillion total parameters, of which 52.8 billion are active per token, giving what the company calls 50.4 times sparsity.[1][2][5] The Palo Alto, California-based company said the model has a native 1-million-token context window and was built by a four-person team in roughly 60 days on 2,304 Nvidia Corp. GB300 graphics processing units.[1][3][4][5] River AI said training consumed about 1.38 million GPU-hours, costing an estimated $7.5 million at an example rate of $5.45 per GPU-hour, and ran on 15.42 trillion tokens, about half the volume the company said is typically needed for competitive coding and reasoning performance.[1][3][4][5] The company reported sustained model FLOPs utilization, a measure of how much of the hardware's theoretical capacity is used productively, of 57% to 57.3% during the run.[1][3][4][5]",
+      "River AI said River-1-Base outperforms open and post-trained models built with two to ten times more pretraining compute, citing its own private December 2026 evaluation set and benchmark comparisons against DeepSeek-V4-Pro-Base and a “recovered” Kimi K3.1 Pro checkpoint.[1][3][4] On identical harnesses against DeepSeek-V4-Pro-Base, River AI reported 59.91% versus 44.40% on SWE-bench Verified Func, 82.18% versus 71.24% on four-shot MATH, and 50.50% versus 47.71% on one-shot LongBench-v2, according to Unite.AI's account of the company's figures.[4] Unite.AI reported that River AI's headline comparison against Kimi K3.1 Pro relies on a privately recovered checkpoint, produced by fitting a rank-16 LoRA adapter to an unreleased public base model, rather than a published base-model score.[4] Unite.AI also reported that River AI acknowledged two limitations: 25.5% of SwiGLU feed-forward units in the first 20 layers remained dormant despite four revival interventions, and the model trails DeepSeek-V4-Pro-Base on the SimpleQA and TriviaQA benchmarks, which River AI attributed to a training focus on code, science and long documents rather than closed-book trivia and broad non-English web recall.[4]",
+      "The model's architecture uses 62 transformer layers routing each token to 16 of 1,536 experts plus two shared experts, splits attention between 46 local sliding-window layers and 16 global layers, and adds what River AI calls Engram conditional memory, a technique SiliconANGLE reported was introduced in January 2026 by researchers at DeepSeek, alongside an “exclusive self-attention” mechanism SiliconANGLE said Apple Inc. introduced in a March 2026 paper.[1][2][4][5] River AI published the weights on Hugging Face as a 254-shard, 5.32-terabyte checkpoint under the River Open Model License, which the company said permits commercial use, fine-tuning, reinforcement learning, distillation and redistribution provided derivative models keep “River” in their name.[1][2][3][4] Unite.AI reported that running the full checkpoint remains a substantial systems task, noting the model card recommends distributed sharding across expert and tensor dimensions rather than single-node automatic device placement.[2][4]",
+      "Crypto Briefing reported that the performance claims come from River AI itself and that independent benchmarks will show whether the model matches them.[3] SiliconANGLE reported that River AI was founded in April 2026 by three former xAI Corp. researchers and raised $1.1 billion from a consortium that included Nvidia and AMD Ventures.[5] Crypto Briefing reported that Igor Babuschkin, a co-founder of xAI, is linked with the company.[3]",
+    ],
+    keyDates: [
+      { date: "April 2026", what: "River AI was founded by three former xAI researchers, according to SiliconANGLE." },
+      { date: "2026 (after founding)", what: "River AI raised $1.1 billion from a consortium including Nvidia and AMD Ventures, according to SiliconANGLE." },
+      { date: "31 December 2026", what: "River AI published River-1-Base on its website and on Hugging Face, and Crypto Briefing and Unite.AI reported the release." },
+      { date: "31 December 2026, 19:25 EST", what: "SiliconANGLE published an updated report on the release." },
+      { date: "1 January 2027", what: "SiliconANGLE's article carries this dateline for the release report." },
+    ],
+    confirmed: [
+      "River AI released River-1-Base, a 2.66-trillion-parameter open-weight model with 52.8 billion active parameters per token and a native 1-million-token context, on 31 December 2026.",
+      "River AI said a four-person team built the model in about 60 days on 2,304 Nvidia GB300 GPUs, training on 15.42 trillion tokens at an estimated cost of $7.5 million and roughly 57% sustained model FLOPs utilization.",
+      "The weights were published on Hugging Face under the River Open Model License, which requires downstream models to keep \"River\" in their name.",
+    ],
+    unclear: [
+      "Reports differ slightly on the exact model FLOPs utilization figure, with some giving 57% and Unite.AI and Crypto Briefing giving 57.3%.",
+      "The nature and extent of Igor Babuschkin's link to River AI is not detailed beyond Crypto Briefing's brief mention.",
+      "Independent, third-party benchmark verification of River-1-Base's reported performance had not been reported at publication.",
+    ],
+    sources: [
+      { name: "River AI — Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency (31 December 2026)", url: "https://river.ai/river-1-base", kind: "Official" },
+      { name: "huggingface.co — riverai-org/River-1", url: "https://huggingface.co/riverai-org/River-1-Base", kind: "Official" },
+      { name: "Crypto Briefing — River AI releases 2.66-trillion-parameter open model it says beats rivals (31 December 2026)", url: "https://cryptobriefing.com/river-ai-releases-river-1-base-open-model/", kind: "Reporting" },
+      { name: "Unite.AI — River AI Says Four-Person Team Built River-1 (31 December 2026)", url: "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/", kind: "Reporting" },
+      { name: "SiliconANGLE — River AI releases cutting-edge River-1-Base model developed in 60 days (1 January 2027)", url: "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/", kind: "Reporting" },
+    ],
+    updates: [{ date: "2027-01-01", note: "First published." }],
+  },
+  {
     slug: "nsa-names-encryption-algorithms-to-replace-first",
     headline: "NSA and four other US agencies name the encryption algorithms to replace first, citing AI labs' mathematical discoveries",
     standfirst:
