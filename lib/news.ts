@@ -62,6 +62,54 @@ export interface NewsStory {
 /** Newest first. */
 export const stories: NewsStory[] = [
   {
+    slug: "anthropic-says-some-claude-user-data-was",
+    headline: "Anthropic says Claude chat titles and some location data were unintentionally sent to fraud-detection vendor Sift for two and a half years",
+    standfirst:
+      "Anthropic disclosed on 1 January 2027 that Claude chat, project and artifact titles, along with page addresses and in some cases mobile location data, were unintentionally sent to fraud-detection vendor Sift from June 2024 to December 2026, with chief technology officer Rahul Patil apologizing and announcing a wider vendor audit.",
+    category: "Security",
+    published: "2027-01-02",
+    updated: "2027-01-02",
+    place: "Anthropic, based in the United States (exact city not stated in sources)",
+    body: [
+      "Anthropic said on 1 January 2027 that it had “unintentionally” sent the titles of Claude chats, projects and artifacts, along with page addresses, to Sift, a vendor the company uses to detect fake accounts and fraud, across Claude on the web and Claude Desktop on all plans from June 2024 to December 2026.[1][2][3][4][5][6][7][8] Anthropic said full conversations, API requests and API responses were not shared, and that the issue also touched the web and desktop versions of Claude Code and Claude Duet during parts of 2026, while the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal, Claude Desktop in third-party mode and Claude for Government were not affected.[1][2][3][4][5][6][8] In limited cases, Anthropic said, Sift may also have collected location data from Claude mobile app users who had granted location access, on app releases between September 2025 and July 2026.[1][2][3][4][5][6][7][8]",
+      "Anthropic's support notice stated plainly that “Sift doesn't need all this data, and we shouldn't have sent it,” and said Sift is working with it to “promptly delete the relevant data from their systems.”[1][4][7] The company said chat titles are usually short summaries Claude generates automatically but can also quote a user's prompt word for word, and can be edited directly by users.[1][2][6][7][8] Page addresses could also carry prompt material, since opening Claude from a link with a pre-filled prompt, or certain Claude Console addresses with search text or Playground links, could include that text in the address shared with Sift.[1][2][4][6]. Sift assured Anthropic that it does not use the title data to train its own models, according to the notice.[1][2][3][4][6][7][8]",
+      "Anthropic chief technology officer Rahul Patil apologized on X on 1 January 2027, saying he had been “going deep with the team on all the questions around user privacy and our anti-fraud systems” and that the company had “found some mistakes.”[1][2][3][7] Patil and Anthropic acknowledged the company had communicated too slowly and that some users learned of the issues from outside reports before hearing from Anthropic directly.[2][3]. Coverage noted the disclosure followed AI researcher David Bellamy flagging the title-sharing on 30 December 2026.[3]. Patil said Anthropic plans to publish privacy principles, regularly audit its vendor relationships and publish findings, review its own data collection, and add staff and infrastructure for the work, and said the audit covers data shared with all of Anthropic's vendors, not only Sift.[1][2][3][7]",
+      "Anthropic told affected users to update the Claude app on iOS and Android to version 1.260709 or later, refresh open Claude or Claude Duet tabs on the web, and restart Claude Desktop to receive the fix.[1][2][3][4]. The company did not say how many users were affected in total or give a completion date for Sift's deletion of the data.[1][2][4]. When reached for further comment, Anthropic declined to provide more information, according to The Verge.[7]",
+      "The Sift disclosure is the second privacy incident Anthropic has disclosed within about a week, following a hidden module called Umber Finch in Claude Desktop that collected device details such as hardware identifiers, security settings and VPN use from fewer than 10% of personal-tier accounts before being shut down on 27 December 2026.[1][3][6][8] Two Claude subscribers have filed a federal lawsuit in California over the Umber Finch test, alleging Anthropic ran device checks without adequate notice or consent, and seeking damages plus a requirement that Anthropic obtain explicit consent for similar checks in future.[6][8]",
+    ],
+    keyDates: [
+      { date: "June 2024", what: "Start of the period Anthropic says Claude chat, project and artifact titles began being sent to Sift on the web and Claude Desktop." },
+      { date: "15–27 December 2026", what: "Anthropic's separate Umber Finch module collected device data from some Claude Desktop users before being shut down." },
+      { date: "30 December 2026", what: "AI researcher David Bellamy flagged that Claude Desktop had sent a private chat title to Sift, according to The Mac Observer." },
+      { date: "December 2026", what: "Anthropic says the main period of title and page-address sharing with Sift ended." },
+      { date: "1 January 2027", what: "Anthropic published a support notice disclosing the Sift data sharing, and CTO Rahul Patil apologized on X." },
+      { date: "2 January 2027", what: "Reporting on the disclosure, including the lawsuit over Umber Finch, continued to circulate." },
+    ],
+    confirmed: [
+      "Anthropic said it unintentionally sent Claude chat, project and artifact titles, plus page addresses, to fraud-detection vendor Sift across Claude on the web and Claude Desktop on all plans from June 2024 to December 2026, and that full conversations and API traffic were not shared.",
+      "Anthropic said Sift may also have collected mobile location data in limited cases between September 2025 and July 2026, and that Sift told Anthropic it does not use the title data to train its models.",
+      "Anthropic CTO Rahul Patil apologized on 1 January 2027 and said the company would publish privacy principles and audit all of its vendor relationships.",
+      "The disclosure came about a week after Anthropic disclosed and shut down a separate device-data-collecting module in Claude Desktop called Umber Finch, which is now the subject of a federal lawsuit by two subscribers in California.",
+    ],
+    unclear: [
+      "Sources do not state how many users in total were affected by the Sift data sharing, or how many had location data collected specifically.",
+      "No completion date is given for Sift's deletion of the erroneously shared data, and Anthropic said it is still investigating for further erroneous sharing.",
+      "Engadget reports more granular date ranges for Claude Code on the web versus Claude Desktop than other sources, which generally describe the Claude Code and Duet exposure only as covering 'parts of 2026.'",
+      "It is not stated where Anthropic or Sift are headquartered, beyond references to a California federal court in the separate Umber Finch lawsuit.",
+    ],
+    sources: [
+      { name: "El-Balad.com — Anthropic user data sent to outside firm: what was shared (1 January 2027)", url: "https://www.el-balad.com/17081979", kind: "Reporting" },
+      { name: "Unite.AI — Anthropic Discloses Erroneous Sharing of Claude Data With Sift (31 December 2026)", url: "https://www.unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift/", kind: "Reporting" },
+      { name: "The Mac Observer — Anthropic Apologizes After Sending 2.5 Years of Claude Data to Sift (1 January 2027)", url: "https://www.macobserver.com/news/anthropic-apologizes-after-sending-2-5-years-of-claude-data-to-sift/", kind: "Reporting" },
+      { name: "Engadget — Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor (1 January 2027)", url: "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/", kind: "Reporting" },
+      { name: "Crypto Briefing — Anthropic says Claude unintentionally shared user data with an outside company for over two years (1 January 2027)", url: "https://cryptobriefing.com/anthropic-claude-shared-user-data-sift/", kind: "Reporting" },
+      { name: "The Decoder — Anthropic discloses a second Claude data leak involving fraud detection vendor Sift (1 January 2027)", url: "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/", kind: "Reporting" },
+      { name: "The Verge — Anthropic says it ‘unintentionally’ sent chat and location data to a third party (1 January 2027)", url: "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift", kind: "Reporting" },
+      { name: "Arageek — Anthropic Admits Claude Chat Titles Went to Fraud Vendor Sift Since 2024 (1 January 2027)", url: "https://www.arageek.com/en/anthropic-admits-claude-sent-chat-titles-to-fraud-vendor-sift-for-two-and-a-half-years", kind: "Reporting" },
+    ],
+    updates: [{ date: "2027-01-02", note: "First published." }],
+  },
+  {
     slug: "river-ai-releases-cutting-edge-river-1-base-model",
     headline: "River AI releases open-weight River-1-Base model, says four-person team built it in about 60 days",
     standfirst:
